@@ -1,5 +1,9 @@
 # Gear Autopsy
 
+<!-- coolcode:guide -->
+Search a device or FCC ID, narrow the exhibit types and open the original filing or independent reference. Confirm the hardware variant against the filing before using its exhibits; the app links to documents rather than republishing them.
+<!-- /coolcode:guide -->
+
 A curated finder for FCC Equipment Authorization System exhibits. Search by device, manufacturer or FCC ID and filter exhibit types. Review a device record or export visible exhibit links as CSV.
 
 ```sh

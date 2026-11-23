@@ -1,0 +1,23 @@
+{
+  "id": "gearautopsy",
+  "title": "Gear Autopsy",
+  "description": "Find device filings and public FCC exhibits by model or FCC ID.",
+  "category": "disclosures",
+  "tags": [
+    "fcc",
+    "hardware",
+    "teardown",
+    "router",
+    "electronics",
+    "manual"
+  ],
+  "icon": "cpu",
+  "url": "/gearautopsy/",
+  "source": "https://github.com/jsdyer/gearautopsy",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "reference",
+    "detail": "The tool links selected devices to their reviewed FCC equipment exhibits."
+  }
+}
