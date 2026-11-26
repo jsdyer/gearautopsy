@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "raspberry-pi-5",
+    "title": "Raspberry Pi 5 FCC Filing and Board Photos",
+    "description": "Open the Raspberry Pi 5 filing, FCC ID 2ABCB-RPI5. Follow the original internal photographs, antenna datasheet or installation guide and check the exhibit date.",
+    "setting": "device",
+    "value": "2ABCB-RPI5"
+  },
+  {
+    "slug": "nintendo-switch",
+    "title": "Nintendo Switch HAC-001 FCC Filing and Photos",
+    "description": "Open the HAC-001 Nintendo Switch filing under FCC ID BKEHAC001. Compare the model number printed on the console before using its exhibits. Other Switch generations have separate filings.",
+    "setting": "device",
+    "value": "BKEHAC001"
+  }
+]

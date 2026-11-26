@@ -5,6 +5,8 @@ import re
 import shutil
 from urllib.parse import urlsplit
 
+from public_pages import publish_pages
+
 ROOT = Path(__file__).resolve().parents[1]
 source = json.loads((ROOT / 'data/devices.json').read_text())
 seen = set()
@@ -30,5 +32,6 @@ dist = ROOT / 'dist'
 shutil.rmtree(dist, ignore_errors=True)
 shutil.copytree(ROOT / 'web', dist)
 (dist / 'catalogue.json').write_text(json.dumps(source, ensure_ascii=False, separators=(',', ':')))
+publish_pages(dist, (dist / 'index.html').read_text(encoding='utf-8'), json.loads((ROOT / 'tool.json').read_text()), source)
 (dist / '.nojekyll').touch()
 print(f'{len(seen)} devices, {sum(len(item["exhibits"]) for item in source["devices"])} linked exhibits')

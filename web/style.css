@@ -67,3 +67,9 @@ footer a{white-space:normal}
 @media(max-width:760px){.workspace{grid-template-columns:1fr}.detail{min-height:auto}.results{max-height:22rem;overflow:auto}.detail dl{grid-template-columns:1fr}.detail dt{margin-top:.28rem}nav,main,footer{width:calc(100% - 1.3rem)}}
 @media(prefers-reduced-motion:no-preference){button{transition:background-color .13s,border-color .13s}}
 :root{--bg:#201b15;--panel:#28231b;--sub:#372918;--text:#faf2e5;--muted:#d0c2ac;--line:#635540;--accent:#ffcb7c;--accent-soft:#433423;--header:#1a1712;--ink:#211a10}
+
+.task-entries { display: flex; flex-wrap: wrap; gap: .55rem 1.1rem; margin: .8rem 0; }
+.task-entries a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.task-entries a:first-child { font-weight: bold; }
+.tool-name { font-size: .95rem; margin: .25rem 0; }
+h1 { overflow-wrap: anywhere; }

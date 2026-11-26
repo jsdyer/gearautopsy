@@ -128,7 +128,10 @@ try {
   }
   id('source-date').textContent += ` · reviewed ${source.reviewed}`;
   id('controls').disabled = false;
+  const prefilled = devices.find(device => device.id === document.body.dataset.device);
+  if (prefilled && !location.hash) id('query').value = prefilled.id;
   filter(devices.find(device => location.hash.slice(1).toUpperCase() === device.id)
+    || prefilled
     || devices.find(device => device.id === '2ABCB-RPI5'));
 } catch {
   id('message').textContent = 'The catalogue could not be loaded. Reload or open the official FCC source below.';
