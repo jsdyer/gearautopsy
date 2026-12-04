@@ -1,7 +1,7 @@
 {
   "id": "gearautopsy",
   "title": "Gear Autopsy",
-  "description": "Find device filings and public FCC exhibits by model or FCC ID.",
+  "description": "Look inside phones, consoles, routers and e-readers through public FCC filings. Find internal photos, ID labels, manuals and test reports by model or FCC ID.",
   "category": "disclosures",
   "tags": [
     "fcc",
@@ -18,6 +18,36 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "The tool links selected devices to their reviewed FCC equipment exhibits."
-  }
+    "detail": "Curated FCC equipment filings with independent exhibit references. Coverage varies by model. Dates show when the index was reviewed."
+  },
+  "use_cases": [
+    {
+      "title": "Raspberry Pi 5 FCC Filing and Board Photos",
+      "path": "raspberry-pi-5.html"
+    },
+    {
+      "title": "Nintendo Switch HAC-001 FCC Filing and Photos",
+      "path": "nintendo-switch.html"
+    },
+    {
+      "title": "Browse FCC filings by device and model",
+      "path": "browse.html"
+    },
+    {
+      "title": "Nintendo Switch 2 photos and FCC filing",
+      "path": "fcc-bkebee001.html"
+    },
+    {
+      "title": "BlackBerry Passport photos and FCC filing",
+      "path": "fcc-l6argy180lw.html"
+    },
+    {
+      "title": "Kobo Clara Colour photos and FCC filing",
+      "path": "fcc-noikbn367.html"
+    },
+    {
+      "title": "UniFi Dream Machine photos and FCC filing",
+      "path": "fcc-swx-udm.html"
+    }
+  ]
 }

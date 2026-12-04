@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-16",
+  "reviewed": "2026-12-04",
   "devices": [
     {
       "id": "2ABCB-RPI0W",
@@ -46,7 +46,8 @@
           "available": "2017-02-28",
           "mirror": "https://fccid.io/2ABCB-RPI0W/User-Manual/User-Manual-3296404"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "2ABCB-RPI3BP",
@@ -93,7 +94,8 @@
           "available": "2018-03-14",
           "mirror": "https://fccid.io/2ABCB-RPI3BP/User-Manual/Installation-Guide-3777911"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "2ABCB-RPI4B",
@@ -147,14 +149,15 @@
           "available": "2019-06-24",
           "mirror": "https://fccid.io/2ABCB-RPI4B/User-Manual/Integration-Guide-4325536"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "2ABCB-RPI5",
       "name": "Raspberry Pi 5",
       "maker": "Raspberry Pi Trading",
       "category": "Single-board computers",
-      "summary": "Browse the board photographs and modular radio filings for this Raspberry Pi generation.",
+      "summary": "Start with the two-page internal photo exhibit. Compare it with the exterior and label, then open the installation guide or antenna datasheet.",
       "date": "2023-10-18",
       "deviceClass": "Single board computer",
       "index": "https://fccid.io/2ABCB-RPI5",
@@ -200,8 +203,17 @@
           "title": "Safety and User Guide",
           "available": "2023-10-18",
           "mirror": "https://fccid.io/2ABCB-RPI5/User-Manual/Safety-and-User-Guide-6862364"
+        },
+        {
+          "id": "6862346",
+          "kind": "ID label",
+          "title": "Label Info",
+          "available": "2023-10-18",
+          "mirror": "https://fccid.io/2ABCB-RPI5/Label/Label-Info-6862346"
         }
-      ]
+      ],
+      "reviewed": "2026-12-04",
+      "alternate": "https://device.report/fccid/2abcb-rpi5"
     },
     {
       "id": "2ABCB-PICO2W",
@@ -248,7 +260,8 @@
           "available": "2025-05-21",
           "mirror": "https://fccid.io/2ABCB-PICO2W/User-Manual/Users-Manual-7843875"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BCGA2187",
@@ -302,13 +315,14 @@
           "available": "2021-10-17",
           "mirror": "https://fccid.io/BCGA2187/User-Manual/A2187-Safety-Handling-v1-0-regulatory-statements-5189767"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BCG-A2084",
       "name": "AirPods Pro earbud (A2084)",
       "maker": "Apple",
-      "category": "Finders and wearables",
+      "category": "Headphones and music",
       "summary": "One earbud model. A charging case or a different earbud may have its own approval.",
       "date": "2019-10-28",
       "deviceClass": "Bluetooth Earbud",
@@ -349,7 +363,8 @@
           "available": "2019-11-13",
           "mirror": "https://fccid.io/BCG-A2084/User-Manual/Users-Manual-4475953"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BKEHAC001",
@@ -410,7 +425,8 @@
           "available": "2017-06-25",
           "mirror": "https://fccid.io/BKEHAC001/User-Manual/Users-manual02-3239298"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BKEHAC015",
@@ -471,7 +487,8 @@
           "available": "2017-06-19",
           "mirror": "https://fccid.io/BKEHAC015/User-Manual/Short-Term-Confidential-User-Manual-Notice-3234628"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BKEHDH001",
@@ -525,7 +542,8 @@
           "available": "2019-07-30",
           "mirror": "https://fccid.io/BKEHDH001/User-Manual/05-Short-Term-Confidential-User-Manual-2-4376242"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "BKEHEG001",
@@ -579,13 +597,14 @@
           "available": "2022-01-10",
           "mirror": "https://fccid.io/BKEHEG001/User-Manual/05-Short-Term-Confidential-User-Manual-2-5337297"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "A4RH2G2-42",
       "name": "Google Chromecast (H2G2-42)",
       "maker": "Google",
-      "category": "Streaming and mobile",
+      "category": "Speakers and streaming",
       "summary": "First-generation HDMI streaming dongle.",
       "date": "2013-05-17",
       "deviceClass": "H840 Device",
@@ -619,13 +638,14 @@
           "available": "2013-07-24",
           "mirror": "https://fccid.io/A4RH2G2-42/User-Manual/User-Manual-1967261"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "A4RNC2-6A5",
       "name": "Google Chromecast (NC2-6A5)",
       "maker": "Google",
-      "category": "Streaming and mobile",
+      "category": "Speakers and streaming",
       "summary": "Second-generation Chromecast with separate WLAN and Bluetooth exhibits.",
       "date": "2015-09-09",
       "deviceClass": "Multimedia Device with BLE, 2.4Ghz and 5GHz WLAN Radios",
@@ -666,13 +686,14 @@
           "available": "2016-03-07",
           "mirror": "https://fccid.io/A4RNC2-6A5/User-Manual/Manual-draft-A4RNC2-6A5-06-25-2015-pdf-2739422"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
     },
     {
       "id": "A3LSMS918B",
       "name": "Samsung Galaxy S23 Ultra (SM-S918B)",
       "maker": "Samsung",
-      "category": "Streaming and mobile",
+      "category": "Phones",
       "summary": "This regional model has radio test reports for multiple technologies. Its internal-photo listing has metadata only in the index.",
       "date": "2022-11-29",
       "deviceClass": "GSM/WCDMA/LTE/5G NR Phone + BT/BLE, DTS/UNII a/b/g/n/ac/ax, NFC, WPT and UWB",
@@ -720,7 +741,4809 @@
           "available": "2023-05-27",
           "mirror": "https://fccid.io/A3LSMS918B/User-Manual/Safety-information-Rev-1-9-4-221107-Part1-6218990"
         }
-      ]
+      ],
+      "reviewed": "2026-11-16"
+    },
+    {
+      "id": "BKEHAC013",
+      "maker": "Nintendo Co Ltd",
+      "date": "2017-01-19",
+      "deviceClass": "Game Controller",
+      "index": "https://fccid.io/BKEHAC013",
+      "exhibits": [
+        {
+          "id": "3265211",
+          "kind": "Internal photos",
+          "title": "(Short-Term Confidential) Internal Photo",
+          "available": "2017-07-19",
+          "mirror": "https://fccid.io/BKEHAC013/Internal-Photos/Short-Term-Confidential-Internal-Photo-3265211"
+        },
+        {
+          "id": "3265210",
+          "kind": "External photos",
+          "title": "(Short-Term Confidential) External Photo",
+          "available": "2017-07-19",
+          "mirror": "https://fccid.io/BKEHAC013/External-Photos/Short-Term-Confidential-External-Photo-3265210"
+        },
+        {
+          "id": "3265212",
+          "kind": "User manual",
+          "title": "(Short-Term Confidential) User Manual",
+          "available": "2017-07-19",
+          "mirror": "https://fccid.io/BKEHAC013/User-Manual/Short-Term-Confidential-User-Manual-3265212"
+        },
+        {
+          "id": "3265207",
+          "kind": "Test report",
+          "title": "FCC Test Report_DSS",
+          "available": "2017-01-19",
+          "mirror": "https://fccid.io/BKEHAC013/Test-Report/FCC-Test-Report-DSS-3265207"
+        },
+        {
+          "id": "3265208",
+          "kind": "ID label",
+          "title": "Label and Location",
+          "available": "2017-01-19",
+          "mirror": "https://fccid.io/BKEHAC013/Label/Label-and-Location-3265208"
+        }
+      ],
+      "name": "Nintendo Switch Pro Controller (HAC-013)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BKEHAC016",
+      "maker": "Nintendo Co Ltd",
+      "date": "2016-12-19",
+      "deviceClass": "Wireless Game Device",
+      "index": "https://fccid.io/BKEHAC016",
+      "exhibits": [
+        {
+          "id": "3232343",
+          "kind": "Internal photos",
+          "title": "(Short-Term Confidential) Internal Photo_HAC-016",
+          "available": "2017-06-18",
+          "mirror": "https://fccid.io/BKEHAC016/Internal-Photos/Short-Term-Confidential-Internal-Photo-HAC-016-3232343"
+        },
+        {
+          "id": "3232342",
+          "kind": "External photos",
+          "title": "(Short-Term Confidential) External Photo_HAC-016",
+          "available": "2017-06-18",
+          "mirror": "https://fccid.io/BKEHAC016/External-Photos/Short-Term-Confidential-External-Photo-HAC-016-3232342"
+        },
+        {
+          "id": "3232344",
+          "kind": "User manual",
+          "title": "(Short-Term Confidential) User Manual",
+          "available": "2017-06-18",
+          "mirror": "https://fccid.io/BKEHAC016/User-Manual/Short-Term-Confidential-User-Manual-3232344"
+        },
+        {
+          "id": "3232339",
+          "kind": "Test report",
+          "title": "FCC Test Report_DSS",
+          "available": "2016-12-19",
+          "mirror": "https://fccid.io/BKEHAC016/Test-Report/FCC-Test-Report-DSS-3232339"
+        },
+        {
+          "id": "3232340",
+          "kind": "ID label",
+          "title": "Label and Location_HAC-016",
+          "available": "2016-12-19",
+          "mirror": "https://fccid.io/BKEHAC016/Label/Label-and-Location-HAC-016-3232340"
+        }
+      ],
+      "name": "Nintendo Switch Joy-Con right (HAC-016)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "AK8CFIZCT1",
+      "maker": "Sony Group Corporation",
+      "date": "2020-04-17",
+      "deviceClass": "Wireless Controller",
+      "index": "https://fccid.io/AK8CFIZCT1",
+      "exhibits": [
+        {
+          "id": "4691270",
+          "kind": "Internal photos",
+          "title": "04 Short-Term Confidential_Internal Photo",
+          "available": "2020-10-15",
+          "mirror": "https://fccid.io/AK8CFIZCT1/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-4691270"
+        },
+        {
+          "id": "4691269",
+          "kind": "External photos",
+          "title": "04 Short-Term Confidential_External Photo",
+          "available": "2020-10-15",
+          "mirror": "https://fccid.io/AK8CFIZCT1/External-Photos/04-Short-Term-Confidential-External-Photo-4691269"
+        },
+        {
+          "id": "4691271",
+          "kind": "User manual",
+          "title": "05 Short-Term Confidential_User Manual",
+          "available": "2020-10-15",
+          "mirror": "https://fccid.io/AK8CFIZCT1/User-Manual/05-Short-Term-Confidential-User-Manual-4691271"
+        },
+        {
+          "id": "4691261",
+          "kind": "Test report",
+          "title": "03 FCC Test Report_DSS",
+          "available": "2020-04-17",
+          "mirror": "https://fccid.io/AK8CFIZCT1/Test-Report/03-FCC-Test-Report-DSS-4691261"
+        },
+        {
+          "id": "4691262",
+          "kind": "ID label",
+          "title": "06 Label and Location",
+          "available": "2020-04-17",
+          "mirror": "https://fccid.io/AK8CFIZCT1/Label/06-Label-and-Location-4691262"
+        }
+      ],
+      "name": "Sony PlayStation 5 DualSense controller (CFI-ZCT1)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "AK8CUHZCT2",
+      "maker": "Sony Group Corporation",
+      "date": "2016-06-17",
+      "deviceClass": "Wireless Controller",
+      "index": "https://fccid.io/AK8CUHZCT2",
+      "exhibits": [
+        {
+          "id": "3026003",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2016-12-14",
+          "mirror": "https://fccid.io/AK8CUHZCT2/Internal-Photos/Internal-photos-3026003"
+        },
+        {
+          "id": "3026002",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2016-12-14",
+          "mirror": "https://fccid.io/AK8CUHZCT2/External-Photos/External-photos-3026002"
+        },
+        {
+          "id": "3026004",
+          "kind": "User manual",
+          "title": "Users manual",
+          "available": "2016-12-14",
+          "mirror": "https://fccid.io/AK8CUHZCT2/User-Manual/Users-manual-3026004"
+        },
+        {
+          "id": "3025972",
+          "kind": "Test report",
+          "title": "Test report",
+          "available": "2016-06-17",
+          "mirror": "https://fccid.io/AK8CUHZCT2/Test-Report/Test-report-3025972"
+        },
+        {
+          "id": "3025973",
+          "kind": "ID label",
+          "title": "ID label & location",
+          "available": "2016-06-17",
+          "mirror": "https://fccid.io/AK8CUHZCT2/Label/ID-label-location-3025973"
+        }
+      ],
+      "name": "Sony PlayStation 4 DualShock 4 controller (CUH-ZCT2)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BKEBEE001",
+      "maker": "Nintendo Co., Ltd.",
+      "date": "2025-03-06",
+      "deviceClass": "Game console",
+      "index": "https://fccid.io/BKEBEE001",
+      "exhibits": [
+        {
+          "id": "8085809",
+          "kind": "Internal photos",
+          "title": "04 STC_Internal Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE001/Internal-Photos/04-STC-Internal-Photo-8085809"
+        },
+        {
+          "id": "8085808",
+          "kind": "External photos",
+          "title": "04 STC_External Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE001/External-Photos/04-STC-External-Photo-8085808"
+        },
+        {
+          "id": "8085810",
+          "kind": "User manual",
+          "title": "05 STC_User Manual_1",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE001/User-Manual/05-STC-User-Manual-1-8085810"
+        },
+        {
+          "id": "8085579",
+          "kind": "Test report",
+          "title": "03 Antenna Spec-AUT Report",
+          "available": "2025-03-06",
+          "mirror": "https://fccid.io/BKEBEE001/Test-Report/03-Antenna-Spec-AUT-Report-8085579"
+        },
+        {
+          "id": "8085587",
+          "kind": "ID label",
+          "title": "06 Label and Location",
+          "available": "2025-03-06",
+          "mirror": "https://fccid.io/BKEBEE001/Label/06-Label-and-Location-8085587"
+        }
+      ],
+      "name": "Nintendo Switch 2 (BEE-001)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BKEBEE012",
+      "maker": "Nintendo Co., Ltd.",
+      "date": "2025-01-22",
+      "deviceClass": "Game controller",
+      "index": "https://fccid.io/BKEBEE012",
+      "exhibits": [
+        {
+          "id": "8006972",
+          "kind": "Internal photos",
+          "title": "04 STC_Internal Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE012/Internal-Photos/04-STC-Internal-Photo-8006972"
+        },
+        {
+          "id": "8006971",
+          "kind": "External photos",
+          "title": "04 STC_External Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE012/External-Photos/04-STC-External-Photo-8006971"
+        },
+        {
+          "id": "8006973",
+          "kind": "User manual",
+          "title": "05 STC_User Manual_1",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE012/User-Manual/05-STC-User-Manual-1-8006973"
+        },
+        {
+          "id": "8006949",
+          "kind": "Test report",
+          "title": "03 Antenna Spec-AUT Report",
+          "available": "2025-01-22",
+          "mirror": "https://fccid.io/BKEBEE012/Test-Report/03-Antenna-Spec-AUT-Report-8006949"
+        },
+        {
+          "id": "8006952",
+          "kind": "ID label",
+          "title": "06 Label and Location",
+          "available": "2025-01-22",
+          "mirror": "https://fccid.io/BKEBEE012/Label/06-Label-and-Location-8006952"
+        }
+      ],
+      "name": "Nintendo Switch 2 Joy-Con 2 left (BEE-012)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BKEBEE014",
+      "maker": "Nintendo Co., Ltd.",
+      "date": "2025-01-22",
+      "deviceClass": "Game controller",
+      "index": "https://fccid.io/BKEBEE014",
+      "exhibits": [
+        {
+          "id": "8006634",
+          "kind": "Internal photos",
+          "title": "04 STC_Internal Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE014/Internal-Photos/04-STC-Internal-Photo-8006634"
+        },
+        {
+          "id": "8006633",
+          "kind": "External photos",
+          "title": "04 STC_External Photo",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE014/External-Photos/04-STC-External-Photo-8006633"
+        },
+        {
+          "id": "8006635",
+          "kind": "User manual",
+          "title": "05 STC_User Manual_1",
+          "available": "2025-06-05",
+          "mirror": "https://fccid.io/BKEBEE014/User-Manual/05-STC-User-Manual-1-8006635"
+        },
+        {
+          "id": "8006601",
+          "kind": "Test report",
+          "title": "03 Antenna Spec-AUT Report",
+          "available": "2025-01-22",
+          "mirror": "https://fccid.io/BKEBEE014/Test-Report/03-Antenna-Spec-AUT-Report-8006601"
+        },
+        {
+          "id": "8006626",
+          "kind": "ID label",
+          "title": "06 Label and Location",
+          "available": "2025-01-22",
+          "mirror": "https://fccid.io/BKEBEE014/Label/06-Label-and-Location-8006626"
+        }
+      ],
+      "name": "Nintendo Switch 2 Joy-Con 2 right (BEE-014)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BKENTR001",
+      "maker": "Nintendo Co Ltd",
+      "date": "2005-06-30",
+      "deviceClass": "Nintendo DS",
+      "index": "https://fccid.io/BKENTR001",
+      "exhibits": [
+        {
+          "id": "558278",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2005-06-30",
+          "mirror": "https://fccid.io/BKENTR001/Internal-Photos/Internal-Photos-558278"
+        },
+        {
+          "id": "558279",
+          "kind": "External photos",
+          "title": "Externa Photos",
+          "available": "2005-06-30",
+          "mirror": "https://fccid.io/BKENTR001/External-Photos/Externa-Photos-558279"
+        },
+        {
+          "id": "457120",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2004-12-21",
+          "mirror": "https://fccid.io/BKENTR001/User-Manual/User-Manual-457120"
+        },
+        {
+          "id": "558281",
+          "kind": "Test report",
+          "title": "Test Setup Photos",
+          "available": "2005-06-30",
+          "mirror": "https://fccid.io/BKENTR001/Test-Report/Test-Setup-Photos-558281"
+        },
+        {
+          "id": "457112",
+          "kind": "ID label",
+          "title": "FCC ID Label",
+          "available": "2004-08-04",
+          "mirror": "https://fccid.io/BKENTR001/Label/FCC-ID-Label-457112"
+        }
+      ],
+      "name": "Nintendo DS (NTR-001)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "C3K1914",
+      "maker": "Microsoft Corporation",
+      "date": "2020-06-20",
+      "deviceClass": "Wireless Computer Device",
+      "index": "https://fccid.io/C3K1914",
+      "exhibits": [
+        {
+          "id": "4762640",
+          "kind": "Internal photos",
+          "title": "1914 Internal Photos",
+          "available": "2020-11-17",
+          "mirror": "https://fccid.io/C3K1914/Internal-Photos/1914-Internal-Photos-4762640"
+        },
+        {
+          "id": "4762639",
+          "kind": "External photos",
+          "title": "1914 External Photos",
+          "available": "2020-11-17",
+          "mirror": "https://fccid.io/C3K1914/External-Photos/1914-External-Photos-4762639"
+        },
+        {
+          "id": "4762641",
+          "kind": "User manual",
+          "title": "1914 WACG",
+          "available": "2020-11-17",
+          "mirror": "https://fccid.io/C3K1914/User-Manual/1914-WACG-4762641"
+        },
+        {
+          "id": "4762546",
+          "kind": "Test report",
+          "title": "R-TR623-FCCISED-BTLE-1",
+          "available": "2020-06-20",
+          "mirror": "https://fccid.io/C3K1914/Test-Report/R-TR623-FCCISED-BTLE-1-4762546"
+        },
+        {
+          "id": "4762633",
+          "kind": "ID label",
+          "title": "Label and Placement",
+          "available": "2020-06-20",
+          "mirror": "https://fccid.io/C3K1914/Label/Label-and-Placement-4762633"
+        }
+      ],
+      "name": "Microsoft Xbox Wireless Controller (1914)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "C3K1708",
+      "maker": "Microsoft Corporation",
+      "date": "2021-09-22",
+      "deviceClass": "Wireless Input Device",
+      "index": "https://fccid.io/C3K1708",
+      "exhibits": [
+        {
+          "id": "3244928",
+          "kind": "Internal photos",
+          "title": "Int Photos_1708_C2PC_120816_Config F",
+          "available": "2017-05-03",
+          "mirror": "https://fccid.io/C3K1708/Internal-Photos/Int-Photos-1708-C2PC-120816-Config-F-3244928"
+        },
+        {
+          "id": "3019208",
+          "kind": "User manual",
+          "title": "Quick Start Guide-Manual",
+          "available": "2016-12-10",
+          "mirror": "https://fccid.io/C3K1708/User-Manual/Quick-Start-Guide-Manual-3019208"
+        },
+        {
+          "id": "5460968",
+          "kind": "Test report",
+          "title": "R-TR727-1708-FCCISED-BTLE-2",
+          "available": "2021-09-22",
+          "mirror": "https://fccid.io/C3K1708/Test-Report/R-TR727-1708-FCCISED-BTLE-2-5460968"
+        },
+        {
+          "id": "3019194",
+          "kind": "ID label",
+          "title": "Label_and_Placement",
+          "available": "2016-06-13",
+          "mirror": "https://fccid.io/C3K1708/Label/Label-and-Placement-3019194"
+        }
+      ],
+      "name": "Microsoft Xbox Wireless Controller (1708)",
+      "category": "Games and consoles",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2ABCB-RPI32",
+      "maker": "Raspberry Pi Trading Ltd",
+      "date": "2016-02-26",
+      "deviceClass": "Raspberry Pi 3 Model B - Single Board Computer",
+      "index": "https://fccid.io/2ABCB-RPI32",
+      "exhibits": [
+        {
+          "id": "2912426",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2016-02-26",
+          "mirror": "https://fccid.io/2ABCB-RPI32/Internal-Photos/Internal-Photos-2912426"
+        },
+        {
+          "id": "2912424",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2016-02-26",
+          "mirror": "https://fccid.io/2ABCB-RPI32/External-Photos/External-Photos-2912424"
+        },
+        {
+          "id": "2912431",
+          "kind": "Test report",
+          "title": "Test Report BTC",
+          "available": "2016-02-26",
+          "mirror": "https://fccid.io/2ABCB-RPI32/Test-Report/Test-Report-BTC-2912431"
+        },
+        {
+          "id": "2912425",
+          "kind": "ID label",
+          "title": "Label ID and Location",
+          "available": "2016-02-26",
+          "mirror": "https://fccid.io/2ABCB-RPI32/Label/Label-ID-and-Location-2912425"
+        }
+      ],
+      "name": "Raspberry Pi 3 Model B",
+      "category": "Single-board computers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2ABCB-RPIZ2",
+      "maker": "Raspberry Pi Trading Ltd",
+      "date": "2021-10-28",
+      "deviceClass": "Radio module",
+      "index": "https://fccid.io/2ABCB-RPIZ2",
+      "exhibits": [
+        {
+          "id": "5513306",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-10-28",
+          "mirror": "https://fccid.io/2ABCB-RPIZ2/Internal-Photos/Internal-Photos-5513306"
+        },
+        {
+          "id": "5513305",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-10-28",
+          "mirror": "https://fccid.io/2ABCB-RPIZ2/External-Photos/External-Photos-5513305"
+        },
+        {
+          "id": "5513316",
+          "kind": "User manual",
+          "title": "Installation Guide",
+          "available": "2021-10-28",
+          "mirror": "https://fccid.io/2ABCB-RPIZ2/User-Manual/Installation-Guide-5513316"
+        },
+        {
+          "id": "5513204",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2021-10-28",
+          "mirror": "https://fccid.io/2ABCB-RPIZ2/Test-Report/Test-Report-5513204"
+        }
+      ],
+      "name": "Raspberry Pi Zero 2 W radio module",
+      "category": "Single-board computers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2ABCB-PICOW",
+      "maker": "Raspberry Pi Trading Ltd",
+      "date": "2022-06-30",
+      "deviceClass": "Single Board Micro-Computer",
+      "index": "https://fccid.io/2ABCB-PICOW",
+      "exhibits": [
+        {
+          "id": "5969740",
+          "kind": "Internal photos",
+          "title": "2ABCB-PICOW_IntPho",
+          "available": "2022-06-30",
+          "mirror": "https://fccid.io/2ABCB-PICOW/Internal-Photos/2ABCB-PICOW-IntPho-5969740"
+        },
+        {
+          "id": "5969739",
+          "kind": "External photos",
+          "title": "2ABCB-PICOW_ExtPho",
+          "available": "2022-06-30",
+          "mirror": "https://fccid.io/2ABCB-PICOW/External-Photos/2ABCB-PICOW-ExtPho-5969739"
+        },
+        {
+          "id": "5969766",
+          "kind": "User manual",
+          "title": "2ABCB-PICOW_UserMan",
+          "available": "2022-06-30",
+          "mirror": "https://fccid.io/2ABCB-PICOW/User-Manual/2ABCB-PICOW-UserMan-5969766"
+        },
+        {
+          "id": "5969745",
+          "kind": "Test report",
+          "title": "2ABCB-PICOW_TRpt_15B",
+          "available": "2022-06-30",
+          "mirror": "https://fccid.io/2ABCB-PICOW/Test-Report/2ABCB-PICOW-TRpt-15B-5969745"
+        },
+        {
+          "id": "5969544",
+          "kind": "ID label",
+          "title": "2ABCB-PICOW_LabelSmpl",
+          "available": "2022-06-30",
+          "mirror": "https://fccid.io/2ABCB-PICOW/Label/2ABCB-PICOW-LabelSmpl-5969544"
+        }
+      ],
+      "name": "Raspberry Pi Pico W",
+      "category": "Single-board computers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2ABCB-RPI400",
+      "maker": "Raspberry Pi Trading Ltd",
+      "date": "2020-11-17",
+      "deviceClass": "Radio Module",
+      "index": "https://fccid.io/2ABCB-RPI400",
+      "exhibits": [
+        {
+          "id": "5002002",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2020-11-17",
+          "mirror": "https://fccid.io/2ABCB-RPI400/External-Photos/External-Photos-5002002"
+        },
+        {
+          "id": "5002003",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2020-11-17",
+          "mirror": "https://fccid.io/2ABCB-RPI400/Label/Label-5002003"
+        }
+      ],
+      "name": "Raspberry Pi 400 radio module",
+      "category": "Single-board computers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2ABCB-RPI500",
+      "maker": "Raspberry Pi Trading Ltd",
+      "date": "2024-12-12",
+      "deviceClass": "Single Board Computer",
+      "index": "https://fccid.io/2ABCB-RPI500",
+      "exhibits": [
+        {
+          "id": "7896010",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2024-12-12",
+          "mirror": "https://fccid.io/2ABCB-RPI500/External-Photos/External-Photos-7896010"
+        },
+        {
+          "id": "7896040",
+          "kind": "User manual",
+          "title": "User Leaflet",
+          "available": "2024-12-12",
+          "mirror": "https://fccid.io/2ABCB-RPI500/User-Manual/User-Leaflet-7896040"
+        },
+        {
+          "id": "7896011",
+          "kind": "ID label",
+          "title": "Labelling 01",
+          "available": "2024-12-12",
+          "mirror": "https://fccid.io/2ABCB-RPI500/Label/Labelling-01-7896011"
+        }
+      ],
+      "name": "Raspberry Pi 500",
+      "category": "Single-board computers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2AC7Z-ESP8266EX",
+      "maker": "ESPRESSIF SYSTEMS (SHANGHAI) CO., LTD",
+      "date": "2014-11-05",
+      "deviceClass": "Wi-Fi Internet of Things Module",
+      "index": "https://fccid.io/2AC7Z-ESP8266EX",
+      "exhibits": [
+        {
+          "id": "2436293",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2014-11-05",
+          "mirror": "https://fccid.io/2AC7Z-ESP8266EX/Internal-Photos/Internal-Photos-2436293"
+        },
+        {
+          "id": "2436291",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2014-11-05",
+          "mirror": "https://fccid.io/2AC7Z-ESP8266EX/External-Photos/External-Photos-2436291"
+        },
+        {
+          "id": "2436300",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2014-11-05",
+          "mirror": "https://fccid.io/2AC7Z-ESP8266EX/User-Manual/User-Manual-2436300"
+        },
+        {
+          "id": "2436297",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2014-11-05",
+          "mirror": "https://fccid.io/2AC7Z-ESP8266EX/Test-Report/Test-Report-2436297"
+        },
+        {
+          "id": "2436294",
+          "kind": "ID label",
+          "title": "Label Location",
+          "available": "2014-11-05",
+          "mirror": "https://fccid.io/2AC7Z-ESP8266EX/Label/Label-Location-2436294"
+        }
+      ],
+      "name": "Espressif ESP8266EX Wi-Fi module",
+      "category": "Radio modules",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "2AC7Z-ESPWROOM32",
+      "maker": "ESPRESSIF SYSTEMS (SHANGHAI) CO., LTD",
+      "date": "2021-08-04",
+      "deviceClass": "Wi-Fi & Bluetooth Module",
+      "index": "https://fccid.io/2AC7Z-ESPWROOM32",
+      "exhibits": [
+        {
+          "id": "5373819",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-08-04",
+          "mirror": "https://fccid.io/2AC7Z-ESPWROOM32/Internal-Photos/Internal-Photos-5373819"
+        },
+        {
+          "id": "5373816",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-08-04",
+          "mirror": "https://fccid.io/2AC7Z-ESPWROOM32/External-Photos/External-Photos-5373816"
+        },
+        {
+          "id": "5373824",
+          "kind": "User manual",
+          "title": "User manual",
+          "available": "2021-08-04",
+          "mirror": "https://fccid.io/2AC7Z-ESPWROOM32/User-Manual/User-manual-5373824"
+        },
+        {
+          "id": "5373787",
+          "kind": "Test report",
+          "title": "SAR Report",
+          "available": "2021-08-04",
+          "mirror": "https://fccid.io/2AC7Z-ESPWROOM32/Test-Report/SAR-Report-5373787"
+        },
+        {
+          "id": "5373820",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2021-08-04",
+          "mirror": "https://fccid.io/2AC7Z-ESPWROOM32/Label/Label-5373820"
+        }
+      ],
+      "name": "Espressif ESP-WROOM-32",
+      "category": "Radio modules",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "Z64-WL18DBMOD",
+      "maker": "Texas Instruments Incorporated",
+      "date": "2022-08-23",
+      "deviceClass": "Digital Transceiver Module",
+      "index": "https://fccid.io/Z64-WL18DBMOD",
+      "exhibits": [
+        {
+          "id": "2482743",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2015-06-21",
+          "mirror": "https://fccid.io/Z64-WL18DBMOD/Internal-Photos/Internal-Photos-2482743"
+        },
+        {
+          "id": "4832131",
+          "kind": "External photos",
+          "title": "Photos Host DUT",
+          "available": "2020-07-29",
+          "mirror": "https://fccid.io/Z64-WL18DBMOD/External-Photos/Photos-Host-DUT-4832131"
+        },
+        {
+          "id": "2482745",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2015-06-21",
+          "mirror": "https://fccid.io/Z64-WL18DBMOD/User-Manual/User-Manual-2482745"
+        },
+        {
+          "id": "6070796",
+          "kind": "Test report",
+          "title": "ETR2202544-01 (2.4GHz)",
+          "available": "2022-08-23",
+          "mirror": "https://fccid.io/Z64-WL18DBMOD/Test-Report/ETR2202544-01-2-4GHz-6070796"
+        },
+        {
+          "id": "2482750",
+          "kind": "ID label",
+          "title": "Label Location",
+          "available": "2014-12-24",
+          "mirror": "https://fccid.io/Z64-WL18DBMOD/Label/Label-Location-2482750"
+        }
+      ],
+      "name": "Texas Instruments WL18DBMOD",
+      "category": "Radio modules",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "PD9AX200NG",
+      "maker": "Intel Corporation",
+      "date": "2023-10-17",
+      "deviceClass": "Intel Wi-Fi 6 AX200",
+      "index": "https://fccid.io/PD9AX200NG",
+      "exhibits": [
+        {
+          "id": "6838926",
+          "kind": "Internal photos",
+          "title": "Internal Photos Part 1",
+          "available": "2024-04-14",
+          "mirror": "https://fccid.io/PD9AX200NG/Internal-Photos/Internal-Photos-Part-1-6838926"
+        },
+        {
+          "id": "6838886",
+          "kind": "External photos",
+          "title": "Appendix A Antenna Location",
+          "available": "2023-10-17",
+          "mirror": "https://fccid.io/PD9AX200NG/External-Photos/Appendix-A-Antenna-Location-6838886"
+        },
+        {
+          "id": "6838937",
+          "kind": "User manual",
+          "title": "TempConfidential_User Guide",
+          "available": "2024-04-14",
+          "mirror": "https://fccid.io/PD9AX200NG/User-Manual/TempConfidential-User-Guide-6838937"
+        },
+        {
+          "id": "6838888",
+          "kind": "ID label",
+          "title": "Label Information",
+          "available": "2023-10-17",
+          "mirror": "https://fccid.io/PD9AX200NG/Label/Label-Information-6838888"
+        }
+      ],
+      "name": "Intel Wi-Fi 6 AX200",
+      "category": "Radio modules",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "PD9AX210NG",
+      "maker": "Intel Corporation",
+      "date": "2026-09-23",
+      "deviceClass": "Intel Wi-Fi 6E AX210",
+      "index": "https://fccid.io/PD9AX210NG",
+      "exhibits": [
+        {
+          "id": "6929594",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2024-05-19",
+          "mirror": "https://fccid.io/PD9AX210NG/Internal-Photos/Internal-Photos-6929594"
+        },
+        {
+          "id": "6929593",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2024-05-19",
+          "mirror": "https://fccid.io/PD9AX210NG/External-Photos/External-Photos-6929593"
+        },
+        {
+          "id": "6929740",
+          "kind": "User manual",
+          "title": "TempConfidential_11_EN Intel WiFi Adapter Information Guide_Draft_Rev05",
+          "available": "2024-05-19",
+          "mirror": "https://fccid.io/PD9AX210NG/User-Manual/TempConfidential-11-EN-Intel-WiFi-Adapter-Information-Guide-Draft-Rev05-6929740"
+        },
+        {
+          "id": "9665802",
+          "kind": "Test report",
+          "title": "210326_WRF Lab_WiFi 6E_Ref Antenna V3.2- Datasheet_Rev02",
+          "available": "2026-09-23",
+          "mirror": "https://fccid.io/PD9AX210NG/Test-Report/210326-WRF-Lab-WiFi-6E-Ref-Antenna-V3-2-Datasheet-Rev02-9665802"
+        },
+        {
+          "id": "9665808",
+          "kind": "ID label",
+          "title": "Label_AX210NGW",
+          "available": "2026-09-23",
+          "mirror": "https://fccid.io/PD9AX210NG/Label/Label-AX210NGW-9665808"
+        }
+      ],
+      "name": "Intel Wi-Fi 6E AX210",
+      "category": "Radio modules",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "Q87-WRT1900AC",
+      "maker": "LINKSYS LLC",
+      "date": "2014-03-04",
+      "deviceClass": "Linksys Smart Wi-Fi Router",
+      "index": "https://fccid.io/Q87-WRT1900AC",
+      "exhibits": [
+        {
+          "id": "2205631",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2014-04-30",
+          "mirror": "https://fccid.io/Q87-WRT1900AC/External-Photos/External-Photos-pdf-2205631"
+        },
+        {
+          "id": "2205632",
+          "kind": "ID label",
+          "title": "Label Location.pdf",
+          "available": "2014-03-04",
+          "mirror": "https://fccid.io/Q87-WRT1900AC/Label/Label-Location-pdf-2205632"
+        }
+      ],
+      "name": "Linksys WRT1900AC",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "PY313200233",
+      "maker": "Netgear Incorporated",
+      "date": "2018-05-17",
+      "deviceClass": "R7000 Smart WiFi Router",
+      "index": "https://fccid.io/PY313200233",
+      "exhibits": [
+        {
+          "id": "3854172",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2018-11-13",
+          "mirror": "https://fccid.io/PY313200233/Internal-Photos/Internal-Photos-3854172"
+        },
+        {
+          "id": "2301459",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2014-12-17",
+          "mirror": "https://fccid.io/PY313200233/External-Photos/External-Photos-pdf-2301459"
+        },
+        {
+          "id": "3854176",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2018-05-17",
+          "mirror": "https://fccid.io/PY313200233/User-Manual/User-Manual-3854176"
+        },
+        {
+          "id": "3854175",
+          "kind": "Test report",
+          "title": "RF Co-location Test Report",
+          "available": "2018-05-17",
+          "mirror": "https://fccid.io/PY313200233/Test-Report/RF-Co-location-Test-Report-3854175"
+        },
+        {
+          "id": "2611486",
+          "kind": "ID label",
+          "title": "Label & Label Location",
+          "available": "2015-05-13",
+          "mirror": "https://fccid.io/PY313200233/Label/Label-Label-Location-2611486"
+        }
+      ],
+      "name": "Netgear Nighthawk R7000",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "PY314200264",
+      "maker": "Netgear Incorporated",
+      "date": "2016-05-31",
+      "deviceClass": "AC3200 Smart Wifi Router",
+      "index": "https://fccid.io/PY314200264",
+      "exhibits": [
+        {
+          "id": "2569516",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2015-09-26",
+          "mirror": "https://fccid.io/PY314200264/Internal-Photos/Internal-Photos-2569516"
+        },
+        {
+          "id": "2569517",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2015-09-26",
+          "mirror": "https://fccid.io/PY314200264/External-Photos/External-Photos-2569517"
+        },
+        {
+          "id": "2569519",
+          "kind": "User manual",
+          "title": "User Manual Installation",
+          "available": "2015-09-26",
+          "mirror": "https://fccid.io/PY314200264/User-Manual/User-Manual-Installation-2569519"
+        },
+        {
+          "id": "3011133",
+          "kind": "Test report",
+          "title": "Test Report (DTS).pdf",
+          "available": "2016-05-31",
+          "mirror": "https://fccid.io/PY314200264/Test-Report/Test-Report-DTS-pdf-3011133"
+        },
+        {
+          "id": "2569524",
+          "kind": "ID label",
+          "title": "Label Info",
+          "available": "2015-03-30",
+          "mirror": "https://fccid.io/PY314200264/Label/Label-Info-2569524"
+        }
+      ],
+      "name": "Netgear AC3200 router",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-UAPACPRO",
+      "maker": "Ubiquiti Inc.",
+      "date": "2020-09-28",
+      "deviceClass": "Digital Transmission Radio",
+      "index": "https://fccid.io/SWX-UAPACPRO",
+      "exhibits": [
+        {
+          "id": "2743796",
+          "kind": "Internal photos",
+          "title": "Int photo",
+          "available": "2015-10-26",
+          "mirror": "https://fccid.io/SWX-UAPACPRO/Internal-Photos/Int-photo-2743796"
+        },
+        {
+          "id": "2743795",
+          "kind": "External photos",
+          "title": "Ext photo",
+          "available": "2015-10-26",
+          "mirror": "https://fccid.io/SWX-UAPACPRO/External-Photos/Ext-photo-2743795"
+        },
+        {
+          "id": "4922931",
+          "kind": "Test report",
+          "title": "Test Rpt DTS",
+          "available": "2020-09-28",
+          "mirror": "https://fccid.io/SWX-UAPACPRO/Test-Report/Test-Rpt-DTS-4922931"
+        },
+        {
+          "id": "2743781",
+          "kind": "ID label",
+          "title": "ID Label",
+          "available": "2015-09-11",
+          "mirror": "https://fccid.io/SWX-UAPACPRO/Label/ID-Label-2743781"
+        }
+      ],
+      "name": "Ubiquiti UniFi AP AC Pro",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-UAPACLR",
+      "maker": "Ubiquiti Inc.",
+      "date": "2020-09-28",
+      "deviceClass": "Digital Transmission Radio",
+      "index": "https://fccid.io/SWX-UAPACLR",
+      "exhibits": [
+        {
+          "id": "2713083",
+          "kind": "Internal photos",
+          "title": "Internal photo",
+          "available": "2015-09-27",
+          "mirror": "https://fccid.io/SWX-UAPACLR/Internal-Photos/Internal-photo-2713083"
+        },
+        {
+          "id": "2713082",
+          "kind": "External photos",
+          "title": "External photo",
+          "available": "2015-09-27",
+          "mirror": "https://fccid.io/SWX-UAPACLR/External-Photos/External-photo-2713082"
+        },
+        {
+          "id": "2713081",
+          "kind": "User manual",
+          "title": "User manual",
+          "available": "2015-09-27",
+          "mirror": "https://fccid.io/SWX-UAPACLR/User-Manual/User-manual-2713081"
+        },
+        {
+          "id": "4922911",
+          "kind": "Test report",
+          "title": "Test Report DTS",
+          "available": "2020-09-28",
+          "mirror": "https://fccid.io/SWX-UAPACLR/Test-Report/Test-Report-DTS-4922911"
+        },
+        {
+          "id": "2713085",
+          "kind": "ID label",
+          "title": "Label info",
+          "available": "2015-08-13",
+          "mirror": "https://fccid.io/SWX-UAPACLR/Label/Label-info-2713085"
+        }
+      ],
+      "name": "Ubiquiti UniFi AP AC LR",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-U6LR",
+      "maker": "Ubiquiti Inc.",
+      "date": "2020-05-20",
+      "deviceClass": "Digital Transmission Radio",
+      "index": "https://fccid.io/SWX-U6LR",
+      "exhibits": [
+        {
+          "id": "4731770",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2020-11-16",
+          "mirror": "https://fccid.io/SWX-U6LR/Internal-Photos/Internal-Photos-4731770"
+        },
+        {
+          "id": "4731769",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2020-11-16",
+          "mirror": "https://fccid.io/SWX-U6LR/External-Photos/External-Photos-4731769"
+        },
+        {
+          "id": "4731768",
+          "kind": "User manual",
+          "title": "User Manual Lite v01",
+          "available": "2020-11-16",
+          "mirror": "https://fccid.io/SWX-U6LR/User-Manual/User-Manual-Lite-v01-4731768"
+        },
+        {
+          "id": "4731757",
+          "kind": "Test report",
+          "title": "Test Rpt UNII-1",
+          "available": "2020-05-20",
+          "mirror": "https://fccid.io/SWX-U6LR/Test-Report/Test-Rpt-UNII-1-4731757"
+        },
+        {
+          "id": "4731775",
+          "kind": "ID label",
+          "title": "Label Info",
+          "available": "2020-05-20",
+          "mirror": "https://fccid.io/SWX-U6LR/Label/Label-Info-4731775"
+        }
+      ],
+      "name": "Ubiquiti UniFi U6 LR",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-U6LITE",
+      "maker": "Ubiquiti Inc.",
+      "date": "2020-08-21",
+      "deviceClass": "UniFi U6 Lite",
+      "index": "https://fccid.io/SWX-U6LITE",
+      "exhibits": [
+        {
+          "id": "4831011",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-01-26",
+          "mirror": "https://fccid.io/SWX-U6LITE/Internal-Photos/Internal-Photos-4831011"
+        },
+        {
+          "id": "4831010",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-01-26",
+          "mirror": "https://fccid.io/SWX-U6LITE/External-Photos/External-Photos-4831010"
+        },
+        {
+          "id": "4855324",
+          "kind": "Test report",
+          "title": "Test Report_BTLE_revised0813",
+          "available": "2020-08-21",
+          "mirror": "https://fccid.io/SWX-U6LITE/Test-Report/Test-Report-BTLE-revised0813-4855324"
+        },
+        {
+          "id": "4778018",
+          "kind": "ID label",
+          "title": "ID Label/Location Info",
+          "available": "2020-06-29",
+          "mirror": "https://fccid.io/SWX-U6LITE/Label/ID-Label-Location-Info-4778018"
+        }
+      ],
+      "name": "Ubiquiti UniFi U6 Lite",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-U6PRO",
+      "maker": "Ubiquiti Inc.",
+      "date": "2020-11-11",
+      "deviceClass": "Digital Transmission Radio",
+      "index": "https://fccid.io/SWX-U6PRO",
+      "exhibits": [
+        {
+          "id": "4864579",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-02-15",
+          "mirror": "https://fccid.io/SWX-U6PRO/Internal-Photos/Internal-Photos-4864579"
+        },
+        {
+          "id": "4864578",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-02-15",
+          "mirror": "https://fccid.io/SWX-U6PRO/External-Photos/External-Photos-4864578"
+        },
+        {
+          "id": "4864577",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2021-02-15",
+          "mirror": "https://fccid.io/SWX-U6PRO/User-Manual/User-Manual-4864577"
+        },
+        {
+          "id": "4981622",
+          "kind": "Test report",
+          "title": "TR5011_U6-Pro_15.407_Unii 2_02",
+          "available": "2020-11-11",
+          "mirror": "https://fccid.io/SWX-U6PRO/Test-Report/TR5011-U6-Pro-15-407-Unii-2-02-4981622"
+        },
+        {
+          "id": "4864584",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2020-08-19",
+          "mirror": "https://fccid.io/SWX-U6PRO/Label/Label-4864584"
+        }
+      ],
+      "name": "Ubiquiti UniFi U6 Pro",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-U7PRO",
+      "maker": "Ubiquiti Inc.",
+      "date": "2024-01-04",
+      "deviceClass": "Digital Transmission Radio",
+      "index": "https://fccid.io/SWX-U7PRO",
+      "exhibits": [
+        {
+          "id": "6988126",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2024-07-02",
+          "mirror": "https://fccid.io/SWX-U7PRO/Internal-Photos/Internal-Photos-6988126"
+        },
+        {
+          "id": "6988127",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2024-07-02",
+          "mirror": "https://fccid.io/SWX-U7PRO/External-Photos/External-Photos-6988127"
+        },
+        {
+          "id": "6988128",
+          "kind": "User manual",
+          "title": "Users Manual E Label",
+          "available": "2024-07-02",
+          "mirror": "https://fccid.io/SWX-U7PRO/User-Manual/Users-Manual-E-Label-6988128"
+        },
+        {
+          "id": "6988145",
+          "kind": "Test report",
+          "title": "Antenna Datasheet",
+          "available": "2024-01-04",
+          "mirror": "https://fccid.io/SWX-U7PRO/Test-Report/Antenna-Datasheet-6988145"
+        },
+        {
+          "id": "6988135",
+          "kind": "ID label",
+          "title": "Label Location",
+          "available": "2024-01-04",
+          "mirror": "https://fccid.io/SWX-U7PRO/Label/Label-Location-6988135"
+        }
+      ],
+      "name": "Ubiquiti UniFi U7 Pro",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "SWX-UDM",
+      "maker": "Ubiquiti Inc.",
+      "date": "2019-03-08",
+      "deviceClass": "UniFi Dream Machine",
+      "index": "https://fccid.io/SWX-UDM",
+      "exhibits": [
+        {
+          "id": "4075898",
+          "kind": "Internal photos",
+          "title": "Internal Photos 1 of 2",
+          "available": "2019-05-18",
+          "mirror": "https://fccid.io/SWX-UDM/Internal-Photos/Internal-Photos-1-of-2-4075898"
+        },
+        {
+          "id": "4075911",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2019-05-18",
+          "mirror": "https://fccid.io/SWX-UDM/External-Photos/External-Photos-4075911"
+        },
+        {
+          "id": "4075916",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2019-05-18",
+          "mirror": "https://fccid.io/SWX-UDM/User-Manual/User-Manual-4075916"
+        },
+        {
+          "id": "4175647",
+          "kind": "Test report",
+          "title": "TestRpt-DFS",
+          "available": "2019-03-08",
+          "mirror": "https://fccid.io/SWX-UDM/Test-Report/TestRpt-DFS-4175647"
+        }
+      ],
+      "name": "Ubiquiti UniFi Dream Machine",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RAC-1304",
+      "maker": "Google LLC",
+      "date": "2017-04-14",
+      "deviceClass": "Dual band WiFi Router",
+      "index": "https://fccid.io/A4RAC-1304",
+      "exhibits": [
+        {
+          "id": "3357311",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2017-10-11",
+          "mirror": "https://fccid.io/A4RAC-1304/Internal-Photos/Internal-Photos-3357311"
+        },
+        {
+          "id": "3357310",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2017-10-11",
+          "mirror": "https://fccid.io/A4RAC-1304/External-Photos/External-Photos-3357310"
+        },
+        {
+          "id": "3357313",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2017-10-11",
+          "mirror": "https://fccid.io/A4RAC-1304/User-Manual/User-Manual-3357313"
+        },
+        {
+          "id": "3357303",
+          "kind": "Test report",
+          "title": "RF Test Report 2.4GHz DTS",
+          "available": "2017-04-14",
+          "mirror": "https://fccid.io/A4RAC-1304/Test-Report/RF-Test-Report-2-4GHz-DTS-3357303"
+        },
+        {
+          "id": "3357267",
+          "kind": "ID label",
+          "title": "Label & Location",
+          "available": "2017-04-14",
+          "mirror": "https://fccid.io/A4RAC-1304/Label/Label-Location-3357267"
+        }
+      ],
+      "name": "Google Wifi (AC-1304)",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4R-H2D",
+      "maker": "Google LLC",
+      "date": "2019-09-30",
+      "deviceClass": "Interactive internet streaming device",
+      "index": "https://fccid.io/A4R-H2D",
+      "exhibits": [
+        {
+          "id": "4449932",
+          "kind": "Internal photos",
+          "title": "A4R-H2D_IntPho",
+          "available": "2020-03-28",
+          "mirror": "https://fccid.io/A4R-H2D/Internal-Photos/A4R-H2D-IntPho-4449932"
+        },
+        {
+          "id": "4449931",
+          "kind": "External photos",
+          "title": "A4R-H2D_ExtPho",
+          "available": "2020-03-28",
+          "mirror": "https://fccid.io/A4R-H2D/External-Photos/A4R-H2D-ExtPho-4449931"
+        },
+        {
+          "id": "4449936",
+          "kind": "User manual",
+          "title": "A4R-H2D_UserMan_1_rev1_20190828",
+          "available": "2020-03-28",
+          "mirror": "https://fccid.io/A4R-H2D/User-Manual/A4R-H2D-UserMan-1-rev1-20190828-4449936"
+        },
+        {
+          "id": "4449944",
+          "kind": "ID label",
+          "title": "A4R-H2D_Label Info_rev2_20190919",
+          "available": "2019-09-30",
+          "mirror": "https://fccid.io/A4R-H2D/Label/A4R-H2D-Label-Info-rev2-20190919-4449944"
+        }
+      ],
+      "name": "Google Nest Wifi router (H2D)",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "MSQ-RTAC68U",
+      "maker": "ASUSTeK Computer Inc",
+      "date": "2016-05-11",
+      "deviceClass": "Wireless-AC1900 Dual Band Gigabit Router",
+      "index": "https://fccid.io/MSQ-RTAC68U",
+      "exhibits": [
+        {
+          "id": "2344520",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2014-08-18",
+          "mirror": "https://fccid.io/MSQ-RTAC68U/Internal-Photos/Internal-Photos-2344520"
+        },
+        {
+          "id": "2344519",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2014-08-18",
+          "mirror": "https://fccid.io/MSQ-RTAC68U/External-Photos/External-Photos-2344519"
+        },
+        {
+          "id": "2344522",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2014-08-18",
+          "mirror": "https://fccid.io/MSQ-RTAC68U/User-Manual/Users-Manual-2344522"
+        },
+        {
+          "id": "2984724",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2016-05-11",
+          "mirror": "https://fccid.io/MSQ-RTAC68U/Test-Report/Test-Report-2984724"
+        },
+        {
+          "id": "2344518",
+          "kind": "ID label",
+          "title": "Label Location",
+          "available": "2014-08-18",
+          "mirror": "https://fccid.io/MSQ-RTAC68U/Label/Label-Location-2344518"
+        }
+      ],
+      "name": "ASUS RT-AC68U",
+      "category": "Routers and access points",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RH0A",
+      "maker": "Google LLC",
+      "date": "2017-09-20",
+      "deviceClass": "Media Streaming Device",
+      "index": "https://fccid.io/A4RH0A",
+      "exhibits": [
+        {
+          "id": "3567402",
+          "kind": "Internal photos",
+          "title": "Int Photos",
+          "available": "2018-03-17",
+          "mirror": "https://fccid.io/A4RH0A/Internal-Photos/Int-Photos-3567402"
+        },
+        {
+          "id": "3567400",
+          "kind": "External photos",
+          "title": "Ext Photos",
+          "available": "2018-03-17",
+          "mirror": "https://fccid.io/A4RH0A/External-Photos/Ext-Photos-3567400"
+        },
+        {
+          "id": "3567428",
+          "kind": "User manual",
+          "title": "Online info",
+          "available": "2018-03-17",
+          "mirror": "https://fccid.io/A4RH0A/User-Manual/Online-info-3567428"
+        },
+        {
+          "id": "3567407",
+          "kind": "Test report",
+          "title": "Test Rpt",
+          "available": "2017-09-20",
+          "mirror": "https://fccid.io/A4RH0A/Test-Report/Test-Rpt-3567407"
+        },
+        {
+          "id": "3567401",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2017-09-20",
+          "mirror": "https://fccid.io/A4RH0A/Label/Label-3567401"
+        }
+      ],
+      "name": "Google Home Mini (H0A)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RH0ME",
+      "maker": "Google LLC",
+      "date": "2016-10-04",
+      "deviceClass": "Media Streaming Device",
+      "index": "https://fccid.io/A4RH0ME",
+      "exhibits": [
+        {
+          "id": "3153638",
+          "kind": "Internal photos",
+          "title": "Internal Device Pictures_V1",
+          "available": "2017-03-29",
+          "mirror": "https://fccid.io/A4RH0ME/Internal-Photos/Internal-Device-Pictures-V1-3153638"
+        },
+        {
+          "id": "3153632",
+          "kind": "External photos",
+          "title": "External Device Pictures_V1",
+          "available": "2016-10-04",
+          "mirror": "https://fccid.io/A4RH0ME/External-Photos/External-Device-Pictures-V1-3153632"
+        },
+        {
+          "id": "3153637",
+          "kind": "User manual",
+          "title": "In-Box Manual_V1",
+          "available": "2017-03-29",
+          "mirror": "https://fccid.io/A4RH0ME/User-Manual/In-Box-Manual-V1-3153637"
+        },
+        {
+          "id": "3153642",
+          "kind": "Test report",
+          "title": "R102507-FCC DFS Report",
+          "available": "2016-10-04",
+          "mirror": "https://fccid.io/A4RH0ME/Test-Report/R102507-FCC-DFS-Report-3153642"
+        },
+        {
+          "id": "3153636",
+          "kind": "ID label",
+          "title": "ID Label_Location Exhibit_V1",
+          "available": "2016-10-04",
+          "mirror": "https://fccid.io/A4RH0ME/Label/ID-Label-Location-Exhibit-V1-3153636"
+        }
+      ],
+      "name": "Google Home (H0ME)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RG9N9N",
+      "maker": "Google LLC",
+      "date": "2020-08-23",
+      "deviceClass": "Wireless Device",
+      "index": "https://fccid.io/A4RG9N9N",
+      "exhibits": [
+        {
+          "id": "4834875",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RG9N9N/Internal-Photos/Internal-Photos-4834875"
+        },
+        {
+          "id": "4834873",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RG9N9N/External-Photos/External-Photos-4834873"
+        },
+        {
+          "id": "4834878",
+          "kind": "User manual",
+          "title": "QSG",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RG9N9N/User-Manual/QSG-4834878"
+        },
+        {
+          "id": "4834886",
+          "kind": "Test report",
+          "title": "Bluetooth-LE_Report",
+          "available": "2020-08-23",
+          "mirror": "https://fccid.io/A4RG9N9N/Test-Report/Bluetooth-LE-Report-4834886"
+        },
+        {
+          "id": "4834881",
+          "kind": "ID label",
+          "title": "ID Label",
+          "available": "2020-08-23",
+          "mirror": "https://fccid.io/A4RG9N9N/Label/ID-Label-4834881"
+        }
+      ],
+      "name": "Google Chromecast voice remote (G9N9N)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RGZRNL",
+      "maker": "Google LLC",
+      "date": "2020-08-23",
+      "deviceClass": "Interactive Media Streaming Device",
+      "index": "https://fccid.io/A4RGZRNL",
+      "exhibits": [
+        {
+          "id": "4837389",
+          "kind": "Internal photos",
+          "title": "GZRNL_Internal_photos",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RGZRNL/Internal-Photos/GZRNL-Internal-photos-4837389"
+        },
+        {
+          "id": "4837384",
+          "kind": "External photos",
+          "title": "GZRNL_External_photos",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RGZRNL/External-Photos/GZRNL-External-photos-4837384"
+        },
+        {
+          "id": "4837383",
+          "kind": "User manual",
+          "title": "GZRNL Safety, Warranty _ Regulatory Guide_draft_rev1",
+          "available": "2021-02-19",
+          "mirror": "https://fccid.io/A4RGZRNL/User-Manual/GZRNL-Safety-Warranty-Regulatory-Guide-draft-rev1-4837383"
+        },
+        {
+          "id": "4837370",
+          "kind": "Test report",
+          "title": "GZRNL_FCC Part 15C WLAN2.4G_Report_20200508",
+          "available": "2020-08-23",
+          "mirror": "https://fccid.io/A4RGZRNL/Test-Report/GZRNL-FCC-Part-15C-WLAN2-4G-Report-20200508-4837370"
+        },
+        {
+          "id": "4837398",
+          "kind": "ID label",
+          "title": "GZRNL - label and location_rev1",
+          "available": "2020-08-23",
+          "mirror": "https://fccid.io/A4RGZRNL/Label/GZRNL-label-and-location-rev1-4837398"
+        }
+      ],
+      "name": "Chromecast with Google TV (GZRNL)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4R-H2C",
+      "maker": "Google LLC",
+      "date": "2020-11-27",
+      "deviceClass": "Interactive media streaming device",
+      "index": "https://fccid.io/A4R-H2C",
+      "exhibits": [
+        {
+          "id": "4987185",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-05-26",
+          "mirror": "https://fccid.io/A4R-H2C/Internal-Photos/Internal-Photos-4987185"
+        },
+        {
+          "id": "4987184",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-05-26",
+          "mirror": "https://fccid.io/A4R-H2C/External-Photos/External-Photos-4987184"
+        },
+        {
+          "id": "4409036",
+          "kind": "User manual",
+          "title": "User Manual_20190805_v1 - Users Manual",
+          "available": "2020-03-08",
+          "mirror": "https://fccid.io/A4R-H2C/User-Manual/User-Manual-20190805-v1-Users-Manual-4409036"
+        },
+        {
+          "id": "4987167",
+          "kind": "Test report",
+          "title": "Test Report_DSS-BT EDR",
+          "available": "2020-11-27",
+          "mirror": "https://fccid.io/A4R-H2C/Test-Report/Test-Report-DSS-BT-EDR-4987167"
+        }
+      ],
+      "name": "Google Nest Mini (H2C)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1842",
+      "maker": "Apple Inc.",
+      "date": "2017-09-12",
+      "deviceClass": "Apple TV 4k",
+      "index": "https://fccid.io/BCGA1842",
+      "exhibits": [
+        {
+          "id": "3554820",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2018-03-10",
+          "mirror": "https://fccid.io/BCGA1842/Internal-Photos/Internal-Photos-3554820"
+        },
+        {
+          "id": "3554797",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2018-03-10",
+          "mirror": "https://fccid.io/BCGA1842/External-Photos/External-Photos-3554797"
+        },
+        {
+          "id": "3555126",
+          "kind": "User manual",
+          "title": "User Manual 01",
+          "available": "2018-03-10",
+          "mirror": "https://fccid.io/BCGA1842/User-Manual/User-Manual-01-3555126"
+        },
+        {
+          "id": "3555174",
+          "kind": "Test report",
+          "title": "Bluetooth Test Report 1",
+          "available": "2017-09-12",
+          "mirror": "https://fccid.io/BCGA1842/Test-Report/Bluetooth-Test-Report-1-3555174"
+        },
+        {
+          "id": "3554703",
+          "kind": "ID label",
+          "title": "Label Information",
+          "available": "2017-09-12",
+          "mirror": "https://fccid.io/BCGA1842/Label/Label-Information-3554703"
+        }
+      ],
+      "name": "Apple TV 4K (A1842)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1625",
+      "maker": "Apple Inc.",
+      "date": "2015-09-09",
+      "deviceClass": "Apple TV",
+      "index": "https://fccid.io/BCGA1625",
+      "exhibits": [
+        {
+          "id": "2731307",
+          "kind": "Internal photos",
+          "title": "A1625_Internal_Photos_v1.0",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCGA1625/Internal-Photos/A1625-Internal-Photos-v1-0-2731307"
+        },
+        {
+          "id": "2731306",
+          "kind": "External photos",
+          "title": "A1625_External_Photos_v1.0",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCGA1625/External-Photos/A1625-External-Photos-v1-0-2731306"
+        },
+        {
+          "id": "2731308",
+          "kind": "User manual",
+          "title": "Apple TV User Guide FCC",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCGA1625/User-Manual/Apple-TV-User-Guide-FCC-2731308"
+        },
+        {
+          "id": "2731251",
+          "kind": "Test report",
+          "title": "15U20087-E1B FCC_IC Bluetooth Report",
+          "available": "2015-09-09",
+          "mirror": "https://fccid.io/BCGA1625/Test-Report/15U20087-E1B-FCC-IC-Bluetooth-Report-2731251"
+        },
+        {
+          "id": "2731295",
+          "kind": "ID label",
+          "title": "A1625_Label_Location_v1.0",
+          "available": "2015-09-09",
+          "mirror": "https://fccid.io/BCGA1625/Label/A1625-Label-Location-v1-0-2731295"
+        }
+      ],
+      "name": "Apple TV (A1625)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA2169",
+      "maker": "Apple Inc.",
+      "date": "2021-04-20",
+      "deviceClass": "Digital Media Receiver",
+      "index": "https://fccid.io/BCGA2169",
+      "exhibits": [
+        {
+          "id": "5200756",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2021-10-03",
+          "mirror": "https://fccid.io/BCGA2169/Internal-Photos/Internal-photos-5200756"
+        },
+        {
+          "id": "5200752",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2021-10-03",
+          "mirror": "https://fccid.io/BCGA2169/External-Photos/External-photos-5200752"
+        },
+        {
+          "id": "5200754",
+          "kind": "User manual",
+          "title": "Info guide",
+          "available": "2021-10-03",
+          "mirror": "https://fccid.io/BCGA2169/User-Manual/Info-guide-5200754"
+        },
+        {
+          "id": "5200605",
+          "kind": "Test report",
+          "title": "2.4GHz WLAN",
+          "available": "2021-04-20",
+          "mirror": "https://fccid.io/BCGA2169/Test-Report/2-4GHz-WLAN-5200605"
+        },
+        {
+          "id": "5200746",
+          "kind": "ID label",
+          "title": "Label and location",
+          "available": "2021-04-20",
+          "mirror": "https://fccid.io/BCGA2169/Label/Label-and-location-5200746"
+        }
+      ],
+      "name": "Apple TV 4K (A2169)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2374",
+      "maker": "Apple Inc.",
+      "date": "2020-10-13",
+      "deviceClass": "Smart Speaker",
+      "index": "https://fccid.io/BCG-A2374",
+      "exhibits": [
+        {
+          "id": "4938486",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2021-04-11",
+          "mirror": "https://fccid.io/BCG-A2374/External-Photos/External-Photographs-4938486"
+        },
+        {
+          "id": "4938495",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2021-04-11",
+          "mirror": "https://fccid.io/BCG-A2374/User-Manual/Users-Manual-4938495"
+        },
+        {
+          "id": "4938464",
+          "kind": "Test report",
+          "title": "Bluetooth HDR Test Report",
+          "available": "2020-10-13",
+          "mirror": "https://fccid.io/BCG-A2374/Test-Report/Bluetooth-HDR-Test-Report-4938464"
+        },
+        {
+          "id": "4938487",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2020-10-13",
+          "mirror": "https://fccid.io/BCG-A2374/Label/FCC-ID-Label-and-Location-4938487"
+        }
+      ],
+      "name": "Apple HomePod mini (A2374)",
+      "category": "Speakers and streaming",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RG025J",
+      "maker": "Google LLC",
+      "date": "2020-06-25",
+      "deviceClass": "Phone",
+      "index": "https://fccid.io/A4RG025J",
+      "exhibits": [
+        {
+          "id": "4675181",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2020-10-18",
+          "mirror": "https://fccid.io/A4RG025J/Internal-Photos/Internal-Photos-4675181"
+        },
+        {
+          "id": "4675180",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2020-10-18",
+          "mirror": "https://fccid.io/A4RG025J/External-Photos/External-photos-4675180"
+        },
+        {
+          "id": "4802934",
+          "kind": "User manual",
+          "title": "User Manual rev",
+          "available": "2020-10-18",
+          "mirror": "https://fccid.io/A4RG025J/User-Manual/User-Manual-rev-4802934"
+        },
+        {
+          "id": "4675294",
+          "kind": "Test report",
+          "title": "HAC RF Report",
+          "available": "2020-06-25",
+          "mirror": "https://fccid.io/A4RG025J/Test-Report/HAC-RF-Report-4675294"
+        },
+        {
+          "id": "4675250",
+          "kind": "ID label",
+          "title": "Label location",
+          "available": "2020-06-25",
+          "mirror": "https://fccid.io/A4RG025J/Label/Label-location-4675250"
+        }
+      ],
+      "name": "Google Pixel 4a (G025J)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A4RG9BQD",
+      "maker": "Google LLC",
+      "date": "2024-10-17",
+      "deviceClass": "Phone",
+      "index": "https://fccid.io/A4RG9BQD",
+      "exhibits": [
+        {
+          "id": "6649091",
+          "kind": "Internal photos",
+          "title": "G9BQD_Internal_Photos",
+          "available": "2024-02-27",
+          "mirror": "https://fccid.io/A4RG9BQD/Internal-Photos/G9BQD-Internal-Photos-6649091"
+        },
+        {
+          "id": "6649090",
+          "kind": "External photos",
+          "title": "G9BQD_External_Photos",
+          "available": "2024-02-27",
+          "mirror": "https://fccid.io/A4RG9BQD/External-Photos/G9BQD-External-Photos-6649090"
+        },
+        {
+          "id": "6649078",
+          "kind": "User manual",
+          "title": "A4RG9BQD_FCC User Manual",
+          "available": "2024-02-27",
+          "mirror": "https://fccid.io/A4RG9BQD/User-Manual/A4RG9BQD-FCC-User-Manual-6649078"
+        },
+        {
+          "id": "6738045",
+          "kind": "Test report",
+          "title": "A4RG9BQD Antenna Report_r1",
+          "available": "2023-08-30",
+          "mirror": "https://fccid.io/A4RG9BQD/Test-Report/A4RG9BQD-Antenna-Report-r1-6738045"
+        },
+        {
+          "id": "6649114",
+          "kind": "ID label",
+          "title": "A4RG9BQD_FCC e-label Declaration",
+          "available": "2023-08-30",
+          "mirror": "https://fccid.io/A4RG9BQD/Label/A4RG9BQD-FCC-e-label-Declaration-6649114"
+        }
+      ],
+      "name": "Google Pixel 8 (G9BQD)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-E2430A",
+      "maker": "Apple Inc.",
+      "date": "2011-10-04",
+      "deviceClass": "iPhone",
+      "index": "https://fccid.io/BCG-E2430A",
+      "exhibits": [
+        {
+          "id": "1544501",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2011-11-20",
+          "mirror": "https://fccid.io/BCG-E2430A/Internal-Photos/Internal-Photos-1544501"
+        },
+        {
+          "id": "1544500",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2011-11-20",
+          "mirror": "https://fccid.io/BCG-E2430A/External-Photos/External-Photos-1544500"
+        },
+        {
+          "id": "1544503",
+          "kind": "User manual",
+          "title": "Draft IPIG Guide",
+          "available": "2011-11-20",
+          "mirror": "https://fccid.io/BCG-E2430A/User-Manual/Draft-IPIG-Guide-1544503"
+        },
+        {
+          "id": "1544474",
+          "kind": "Test report",
+          "title": "BT DTS Test Report",
+          "available": "2011-10-04",
+          "mirror": "https://fccid.io/BCG-E2430A/Test-Report/BT-DTS-Test-Report-1544474"
+        },
+        {
+          "id": "1545043",
+          "kind": "ID label",
+          "title": "Revised FCC ID Label Format and Location",
+          "available": "2011-10-04",
+          "mirror": "https://fccid.io/BCG-E2430A/Label/Revised-FCC-ID-Label-Format-and-Location-1545043"
+        }
+      ],
+      "name": "Apple iPhone 4S",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-E2816A",
+      "maker": "Apple Inc.",
+      "date": "2014-09-09",
+      "deviceClass": "Cellular Phone with Bluetooth and WLAN Radios",
+      "index": "https://fccid.io/BCG-E2816A",
+      "exhibits": [
+        {
+          "id": "2345763",
+          "kind": "Internal photos",
+          "title": "A1549 Internal Photos 1",
+          "available": "2015-03-08",
+          "mirror": "https://fccid.io/BCG-E2816A/Internal-Photos/A1549-Internal-Photos-1-2345763"
+        },
+        {
+          "id": "2345762",
+          "kind": "External photos",
+          "title": "A1549 External Photos",
+          "available": "2015-03-08",
+          "mirror": "https://fccid.io/BCG-E2816A/External-Photos/A1549-External-Photos-2345762"
+        },
+        {
+          "id": "2345799",
+          "kind": "User manual",
+          "title": "SAR Statement",
+          "available": "2015-03-08",
+          "mirror": "https://fccid.io/BCG-E2816A/User-Manual/SAR-Statement-2345799"
+        },
+        {
+          "id": "2344959",
+          "kind": "Test report",
+          "title": "10.2. Calibration Certificate - Magnetic Field Probe AM1DV3 - SN 3092",
+          "available": "2014-09-09",
+          "mirror": "https://fccid.io/BCG-E2816A/Test-Report/10-2-Calibration-Certificate-Magnetic-Field-Probe-AM1DV3-SN-3092-2344959"
+        },
+        {
+          "id": "2345640",
+          "kind": "ID label",
+          "title": "A1549 Label",
+          "available": "2014-09-09",
+          "mirror": "https://fccid.io/BCG-E2816A/Label/A1549-Label-2345640"
+        }
+      ],
+      "name": "Apple iPhone 6",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-E2946A",
+      "maker": "Apple Inc.",
+      "date": "2015-09-09",
+      "deviceClass": "Cellular Phone with Bluetooth and WLAN Radios",
+      "index": "https://fccid.io/BCG-E2946A",
+      "exhibits": [
+        {
+          "id": "2696761",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCG-E2946A/Internal-Photos/Internal-Photos-2696761"
+        },
+        {
+          "id": "2696760",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCG-E2946A/External-Photos/External-Photos-2696760"
+        },
+        {
+          "id": "2696773",
+          "kind": "User manual",
+          "title": "RF exposure statements",
+          "available": "2016-03-06",
+          "mirror": "https://fccid.io/BCG-E2946A/User-Manual/RF-exposure-statements-2696773"
+        },
+        {
+          "id": "2697225",
+          "kind": "Test report",
+          "title": "2G 3G Report 1",
+          "available": "2015-09-09",
+          "mirror": "https://fccid.io/BCG-E2946A/Test-Report/2G-3G-Report-1-2697225"
+        },
+        {
+          "id": "2731329",
+          "kind": "ID label",
+          "title": "A1633_A1688_A1691_A1700_FCC_E-Label_Info_v1.1",
+          "available": "2015-09-09",
+          "mirror": "https://fccid.io/BCG-E2946A/Label/A1633-A1688-A1691-A1700-FCC-E-Label-Info-v1-1-2731329"
+        }
+      ],
+      "name": "Apple iPhone 6s",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-E3542A",
+      "maker": "Apple Inc.",
+      "date": "2020-10-13",
+      "deviceClass": "SMARTPHONE",
+      "index": "https://fccid.io/BCG-E3542A",
+      "exhibits": [
+        {
+          "id": "4941279",
+          "kind": "Internal photos",
+          "title": "Internal_Photos_v1.5.pdf",
+          "available": "2021-03-12",
+          "mirror": "https://fccid.io/BCG-E3542A/Internal-Photos/Internal-Photos-v1-5-pdf-4941279"
+        },
+        {
+          "id": "4905135",
+          "kind": "External photos",
+          "title": "External_Photos_v1.1",
+          "available": "2021-03-12",
+          "mirror": "https://fccid.io/BCG-E3542A/External-Photos/External-Photos-v1-1-4905135"
+        },
+        {
+          "id": "4916455",
+          "kind": "User manual",
+          "title": "AA19xx_SAR_Statement",
+          "available": "2021-03-12",
+          "mirror": "https://fccid.io/BCG-E3542A/User-Manual/AA19xx-SAR-Statement-4916455"
+        },
+        {
+          "id": "4943076",
+          "kind": "Test report",
+          "title": "13179116-E10V5 FCC LTE Carrier Aggregation Report",
+          "available": "2020-10-13",
+          "mirror": "https://fccid.io/BCG-E3542A/Test-Report/13179116-E10V5-FCC-LTE-Carrier-Aggregation-Report-4943076"
+        },
+        {
+          "id": "4905125",
+          "kind": "ID label",
+          "title": "FCC_E-Label_Info_v1.1",
+          "available": "2020-10-13",
+          "mirror": "https://fccid.io/BCG-E3542A/Label/FCC-E-Label-Info-v1-1-4905125"
+        }
+      ],
+      "name": "Apple iPhone 12 (A2172)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMG991U",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2024-11-04",
+      "deviceClass": "Mobile Phone",
+      "index": "https://fccid.io/A3LSMG991U",
+      "exhibits": [
+        {
+          "id": "5006762",
+          "kind": "Internal photos",
+          "title": "Internal Photos_20201106_v1 - A3LSMG991U_FCC_Internal Photos",
+          "available": "2021-06-07",
+          "mirror": "https://fccid.io/A3LSMG991U/Internal-Photos/Internal-Photos-20201106-v1-A3LSMG991U-FCC-Internal-Photos-5006762"
+        },
+        {
+          "id": "5006761",
+          "kind": "External photos",
+          "title": "External Photos_20201106_v1 - A3LSMG991U_FCC_External Photos",
+          "available": "2021-06-07",
+          "mirror": "https://fccid.io/A3LSMG991U/External-Photos/External-Photos-20201106-v1-A3LSMG991U-FCC-External-Photos-5006761"
+        },
+        {
+          "id": "5006760",
+          "kind": "User manual",
+          "title": "User Manual_20201118_v1 - A3LSMG991U_User Manual_unlock",
+          "available": "2021-06-07",
+          "mirror": "https://fccid.io/A3LSMG991U/User-Manual/User-Manual-20201118-v1-A3LSMG991U-User-Manual-unlock-5006760"
+        },
+        {
+          "id": "6017178",
+          "kind": "Test report",
+          "title": "Test Report_20220715_v1 - A3LSMG991U_RF EMISSION",
+          "available": "2022-08-03",
+          "mirror": "https://fccid.io/A3LSMG991U/Test-Report/Test-Report-20220715-v1-A3LSMG991U-RF-EMISSION-6017178"
+        }
+      ],
+      "name": "Samsung Galaxy S21 (SM-G991U)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS928U",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2024-11-06",
+      "deviceClass": "Portable Handset",
+      "index": "https://fccid.io/A3LSMS928U",
+      "exhibits": [
+        {
+          "id": "6950827",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2024-05-27",
+          "mirror": "https://fccid.io/A3LSMS928U/Internal-Photos/Internal-Photographs-6950827"
+        },
+        {
+          "id": "6901766",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2024-05-27",
+          "mirror": "https://fccid.io/A3LSMS928U/External-Photos/External-Photographs-6901766"
+        },
+        {
+          "id": "6934234",
+          "kind": "Test report",
+          "title": "6E OFDM Test Report 1",
+          "available": "2023-11-29",
+          "mirror": "https://fccid.io/A3LSMS928U/Test-Report/6E-OFDM-Test-Report-1-6934234"
+        }
+      ],
+      "name": "Samsung Galaxy S24 Ultra (SM-S928U)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS938U",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2024-11-26",
+      "deviceClass": "Portable Handset",
+      "index": "https://fccid.io/A3LSMS938U",
+      "exhibits": [
+        {
+          "id": "7789226",
+          "kind": "Internal photos",
+          "title": "Internal Photographs 1",
+          "available": "2025-05-25",
+          "mirror": "https://fccid.io/A3LSMS938U/Internal-Photos/Internal-Photographs-1-7789226"
+        },
+        {
+          "id": "7789224",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2025-05-25",
+          "mirror": "https://fccid.io/A3LSMS938U/External-Photos/External-Photographs-7789224"
+        },
+        {
+          "id": "7789330",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2025-05-25",
+          "mirror": "https://fccid.io/A3LSMS938U/User-Manual/Users-Manual-7789330"
+        },
+        {
+          "id": "7846975",
+          "kind": "Test report",
+          "title": "Bluetooth Test Report 1",
+          "available": "2024-11-26",
+          "mirror": "https://fccid.io/A3LSMS938U/Test-Report/Bluetooth-Test-Report-1-7846975"
+        }
+      ],
+      "name": "Samsung Galaxy S25 Ultra (SM-S938U)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS938B",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2024-12-02",
+      "deviceClass": "Portable Handset",
+      "index": "https://fccid.io/A3LSMS938B",
+      "exhibits": [
+        {
+          "id": "7820091",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2025-05-31",
+          "mirror": "https://fccid.io/A3LSMS938B/Internal-Photos/Internal-Photographs-7820091"
+        },
+        {
+          "id": "7820089",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2025-05-31",
+          "mirror": "https://fccid.io/A3LSMS938B/External-Photos/External-Photographs-7820089"
+        },
+        {
+          "id": "7820769",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2025-05-31",
+          "mirror": "https://fccid.io/A3LSMS938B/User-Manual/Users-Manual-7820769"
+        },
+        {
+          "id": "7820749",
+          "kind": "Test report",
+          "title": "Antenna Gain Report",
+          "available": "2024-12-02",
+          "mirror": "https://fccid.io/A3LSMS938B/Test-Report/Antenna-Gain-Report-7820749"
+        },
+        {
+          "id": "7820090",
+          "kind": "ID label",
+          "title": "E-Label and Location",
+          "available": "2024-12-02",
+          "mirror": "https://fccid.io/A3LSMS938B/Label/E-Label-and-Location-7820090"
+        }
+      ],
+      "name": "Samsung Galaxy S25 Ultra (SM-S938B)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS948U",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2025-12-07",
+      "deviceClass": "Portable Handset",
+      "index": "https://fccid.io/A3LSMS948U",
+      "exhibits": [
+        {
+          "id": "8728218",
+          "kind": "Internal photos",
+          "title": "Internal Photographs 1",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948U/Internal-Photos/Internal-Photographs-1-8728218"
+        },
+        {
+          "id": "8729521",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948U/External-Photos/External-Photographs-8729521"
+        },
+        {
+          "id": "8729501",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948U/User-Manual/User-Manual-8729501"
+        },
+        {
+          "id": "8729439",
+          "kind": "Test report",
+          "title": "Antenna Gain Report",
+          "available": "2025-12-07",
+          "mirror": "https://fccid.io/A3LSMS948U/Test-Report/Antenna-Gain-Report-8729439"
+        },
+        {
+          "id": "8729522",
+          "kind": "ID label",
+          "title": "E-Label and Location",
+          "available": "2025-12-07",
+          "mirror": "https://fccid.io/A3LSMS948U/Label/E-Label-and-Location-8729522"
+        }
+      ],
+      "name": "Samsung Galaxy S26 Ultra (SM-S948U)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS948B",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2025-12-07",
+      "deviceClass": "Portable Handset",
+      "index": "https://fccid.io/A3LSMS948B",
+      "exhibits": [
+        {
+          "id": "8763375",
+          "kind": "Internal photos",
+          "title": "Internal Photographs 1",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948B/Internal-Photos/Internal-Photographs-1-8763375"
+        },
+        {
+          "id": "8763373",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948B/External-Photos/External-Photographs-8763373"
+        },
+        {
+          "id": "8763024",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2026-06-05",
+          "mirror": "https://fccid.io/A3LSMS948B/User-Manual/User-Manual-8763024"
+        },
+        {
+          "id": "8857488",
+          "kind": "Test report",
+          "title": "Antenna Gain Report",
+          "available": "2025-12-07",
+          "mirror": "https://fccid.io/A3LSMS948B/Test-Report/Antenna-Gain-Report-8857488"
+        },
+        {
+          "id": "8763374",
+          "kind": "ID label",
+          "title": "E-Label and Location",
+          "available": "2025-12-07",
+          "mirror": "https://fccid.io/A3LSMS948B/Label/E-Label-and-Location-8763374"
+        }
+      ],
+      "name": "Samsung Galaxy S26 Ultra (SM-S948B)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMS931U",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2024-11-26",
+      "deviceClass": "Mobile Phone",
+      "index": "https://fccid.io/A3LSMS931U",
+      "exhibits": [
+        {
+          "id": "7790067",
+          "kind": "Internal photos",
+          "title": "A3LSMS931U_INTERNAL PHOTO",
+          "available": "2025-04-29",
+          "mirror": "https://fccid.io/A3LSMS931U/Internal-Photos/A3LSMS931U-INTERNAL-PHOTO-7790067"
+        },
+        {
+          "id": "7790066",
+          "kind": "External photos",
+          "title": "A3LSMS931U_EXTERNAL PHOTO",
+          "available": "2025-04-29",
+          "mirror": "https://fccid.io/A3LSMS931U/External-Photos/A3LSMS931U-EXTERNAL-PHOTO-7790066"
+        },
+        {
+          "id": "7805551",
+          "kind": "User manual",
+          "title": "A3LSMS931U_Users manual_R2",
+          "available": "2025-04-29",
+          "mirror": "https://fccid.io/A3LSMS931U/User-Manual/A3LSMS931U-Users-manual-R2-7805551"
+        },
+        {
+          "id": "7820896",
+          "kind": "Test report",
+          "title": "A3LSMS931U_HAC RF Emission_TEST_REPORT R2",
+          "available": "2024-11-26",
+          "mirror": "https://fccid.io/A3LSMS931U/Test-Report/A3LSMS931U-HAC-RF-Emission-TEST-REPORT-R2-7820896"
+        },
+        {
+          "id": "7790068",
+          "kind": "ID label",
+          "title": "A3LSMS931U_Description of E-label",
+          "available": "2024-11-26",
+          "mirror": "https://fccid.io/A3LSMS931U/Label/A3LSMS931U-Description-of-E-label-7790068"
+        }
+      ],
+      "name": "Samsung Galaxy S25 (SM-S931U)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "L6AREC70UW",
+      "maker": "BlackBerry Limited",
+      "date": "2012-02-14",
+      "deviceClass": "Handheld Blackberry® with GSM/EDGE 850/1900, WCMDA FDD II/V, 802.11a/b/g/n, Bluetooth, NFC and GPS",
+      "index": "https://fccid.io/L6AREC70UW",
+      "exhibits": [
+        {
+          "id": "1575155",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2011-12-24",
+          "mirror": "https://fccid.io/L6AREC70UW/Internal-Photos/Internal-Photos-1575155"
+        },
+        {
+          "id": "1575147",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2011-12-24",
+          "mirror": "https://fccid.io/L6AREC70UW/External-Photos/External-Photos-1575147"
+        },
+        {
+          "id": "1575153",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2011-12-24",
+          "mirror": "https://fccid.io/L6AREC70UW/User-Manual/User-Manual-1575153"
+        },
+        {
+          "id": "1636456",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2012-02-14",
+          "mirror": "https://fccid.io/L6AREC70UW/Test-Report/Test-Report-1636456"
+        },
+        {
+          "id": "1575146",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2011-11-09",
+          "mirror": "https://fccid.io/L6AREC70UW/Label/Label-1575146"
+        }
+      ],
+      "name": "BlackBerry Bold 9790 (REC70UW)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "L6ABBA1001",
+      "maker": "BlackBerry Limited",
+      "date": "2016-09-26",
+      "deviceClass": "GSM Quad-band/HSPA-UMTS Penta-band/ LTE Deca-band mobile phone",
+      "index": "https://fccid.io/L6ABBA1001",
+      "exhibits": [
+        {
+          "id": "3143966",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2017-03-21",
+          "mirror": "https://fccid.io/L6ABBA1001/Internal-Photos/Internal-photos-3143966"
+        },
+        {
+          "id": "3143964",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2017-03-21",
+          "mirror": "https://fccid.io/L6ABBA1001/External-Photos/External-photos-3143964"
+        },
+        {
+          "id": "3143974",
+          "kind": "User manual",
+          "title": "User manual",
+          "available": "2017-03-21",
+          "mirror": "https://fccid.io/L6ABBA1001/User-Manual/User-manual-3143974"
+        },
+        {
+          "id": "3143865",
+          "kind": "Test report",
+          "title": "Test report",
+          "available": "2016-09-26",
+          "mirror": "https://fccid.io/L6ABBA1001/Test-Report/Test-report-3143865"
+        },
+        {
+          "id": "3143965",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2016-09-26",
+          "mirror": "https://fccid.io/L6ABBA1001/Label/Label-3143965"
+        }
+      ],
+      "name": "BlackBerry DTEK60 (BBA100-1)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "L6ARGY180LW",
+      "maker": "BlackBerry Limited",
+      "date": "2014-07-30",
+      "deviceClass": "Mobile phone with GSM/GPRS/EDGE 850/1900, WCDMA/HSPA FDD 2, 4, 5, LTE Bands 2, 4, 5, 13, 17, 802.11 a/b/g/n/ac, Bluetooth, NFC, FM Radio and GPS.",
+      "index": "https://fccid.io/L6ARGY180LW",
+      "exhibits": [
+        {
+          "id": "2340301",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2014-10-13",
+          "mirror": "https://fccid.io/L6ARGY180LW/Internal-Photos/Internal-Photos-2340301"
+        },
+        {
+          "id": "2340257",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2014-10-13",
+          "mirror": "https://fccid.io/L6ARGY180LW/External-Photos/External-Photos-2340257"
+        },
+        {
+          "id": "2340299",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2014-10-13",
+          "mirror": "https://fccid.io/L6ARGY180LW/User-Manual/User-Manual-2340299"
+        },
+        {
+          "id": "2340261",
+          "kind": "Test report",
+          "title": "HAC RF Test Report",
+          "available": "2014-07-30",
+          "mirror": "https://fccid.io/L6ARGY180LW/Test-Report/HAC-RF-Test-Report-2340261"
+        },
+        {
+          "id": "2340256",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2014-07-30",
+          "mirror": "https://fccid.io/L6ARGY180LW/Label/Label-2340256"
+        }
+      ],
+      "name": "BlackBerry Passport (RGY180LW)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "L6ARDZ20CW",
+      "maker": "BlackBerry Limited",
+      "date": "2011-11-08",
+      "deviceClass": "Handheld Blackberry® with CDMA2000/1xEVDO, Bluetooth, 802.11b/g/n, NFC and GPS",
+      "index": "https://fccid.io/L6ARDZ20CW",
+      "exhibits": [
+        {
+          "id": "1576783",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2011-12-23",
+          "mirror": "https://fccid.io/L6ARDZ20CW/Internal-Photos/Internal-photos-1576783"
+        },
+        {
+          "id": "1576777",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2011-12-23",
+          "mirror": "https://fccid.io/L6ARDZ20CW/External-Photos/External-photos-1576777"
+        },
+        {
+          "id": "1576782",
+          "kind": "User manual",
+          "title": "User SIB",
+          "available": "2011-12-23",
+          "mirror": "https://fccid.io/L6ARDZ20CW/User-Manual/User-SIB-1576782"
+        },
+        {
+          "id": "1576673",
+          "kind": "Test report",
+          "title": "HAC RF Annex A",
+          "available": "2011-11-08",
+          "mirror": "https://fccid.io/L6ARDZ20CW/Test-Report/HAC-RF-Annex-A-1576673"
+        },
+        {
+          "id": "1576776",
+          "kind": "ID label",
+          "title": "Labels",
+          "available": "2011-11-08",
+          "mirror": "https://fccid.io/L6ARDZ20CW/Label/Labels-1576776"
+        }
+      ],
+      "name": "BlackBerry Curve (RDZ20CW)",
+      "category": "Phones",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1644",
+      "maker": "Apple Inc.",
+      "date": "2015-08-14",
+      "deviceClass": "Bluetooth Device",
+      "index": "https://fccid.io/BCGA1644",
+      "exhibits": [
+        {
+          "id": "2714876",
+          "kind": "Internal photos",
+          "title": "internal photos",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1644/Internal-Photos/internal-photos-2714876"
+        },
+        {
+          "id": "2714873",
+          "kind": "External photos",
+          "title": "external photos",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1644/External-Photos/external-photos-2714873"
+        },
+        {
+          "id": "2714872",
+          "kind": "User manual",
+          "title": "user guide",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1644/User-Manual/user-guide-2714872"
+        },
+        {
+          "id": "2714860",
+          "kind": "Test report",
+          "title": "test report - DSS",
+          "available": "2015-08-14",
+          "mirror": "https://fccid.io/BCGA1644/Test-Report/test-report-DSS-2714860"
+        },
+        {
+          "id": "2714879",
+          "kind": "ID label",
+          "title": "label info",
+          "available": "2015-08-14",
+          "mirror": "https://fccid.io/BCGA1644/Label/label-info-2714879"
+        }
+      ],
+      "name": "Apple Magic Keyboard (A1644)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1657",
+      "maker": "Apple Inc.",
+      "date": "2015-08-14",
+      "deviceClass": "Bluetooth Device",
+      "index": "https://fccid.io/BCGA1657",
+      "exhibits": [
+        {
+          "id": "2714939",
+          "kind": "Internal photos",
+          "title": "internal photos",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1657/Internal-Photos/internal-photos-2714939"
+        },
+        {
+          "id": "2714938",
+          "kind": "External photos",
+          "title": "external photos",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1657/External-Photos/external-photos-2714938"
+        },
+        {
+          "id": "2714937",
+          "kind": "User manual",
+          "title": "user guide",
+          "available": "2016-02-10",
+          "mirror": "https://fccid.io/BCGA1657/User-Manual/user-guide-2714937"
+        },
+        {
+          "id": "2715393",
+          "kind": "Test report",
+          "title": "test report - DSS(BT)",
+          "available": "2015-08-14",
+          "mirror": "https://fccid.io/BCGA1657/Test-Report/test-report-DSS-BT-2715393"
+        },
+        {
+          "id": "2715933",
+          "kind": "ID label",
+          "title": "label info - rev",
+          "available": "2015-08-14",
+          "mirror": "https://fccid.io/BCGA1657/Label/label-info-rev-2715933"
+        }
+      ],
+      "name": "Apple Magic Mouse 2 (A1657)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1535",
+      "maker": "Apple Inc.",
+      "date": "2015-10-13",
+      "deviceClass": "Bluetooth Device",
+      "index": "https://fccid.io/BCGA1535",
+      "exhibits": [
+        {
+          "id": "2772111",
+          "kind": "Internal photos",
+          "title": "internal photos",
+          "available": "2016-04-10",
+          "mirror": "https://fccid.io/BCGA1535/Internal-Photos/internal-photos-2772111"
+        },
+        {
+          "id": "2772110",
+          "kind": "External photos",
+          "title": "external photos",
+          "available": "2016-04-10",
+          "mirror": "https://fccid.io/BCGA1535/External-Photos/external-photos-2772110"
+        },
+        {
+          "id": "2774486",
+          "kind": "User manual",
+          "title": "user guide rev",
+          "available": "2016-04-10",
+          "mirror": "https://fccid.io/BCGA1535/User-Manual/user-guide-rev-2774486"
+        },
+        {
+          "id": "2772099",
+          "kind": "Test report",
+          "title": "test report - DSS(BT)",
+          "available": "2015-10-13",
+          "mirror": "https://fccid.io/BCGA1535/Test-Report/test-report-DSS-BT-2772099"
+        },
+        {
+          "id": "2772114",
+          "kind": "ID label",
+          "title": "label info",
+          "available": "2015-10-13",
+          "mirror": "https://fccid.io/BCGA1535/Label/label-info-2772114"
+        }
+      ],
+      "name": "Apple Magic Trackpad 2 (A1535)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZMR0077",
+      "maker": "Logitech Far East Ltd",
+      "date": "2019-05-23",
+      "deviceClass": "Wireless Mouse",
+      "index": "https://fccid.io/JNZMR0077",
+      "exhibits": [
+        {
+          "id": "4292222",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2019-11-19",
+          "mirror": "https://fccid.io/JNZMR0077/Internal-Photos/Internal-photos-4292222"
+        },
+        {
+          "id": "4292221",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2019-11-19",
+          "mirror": "https://fccid.io/JNZMR0077/External-Photos/External-photos-4292221"
+        },
+        {
+          "id": "4292231",
+          "kind": "User manual",
+          "title": "Users manual",
+          "available": "2019-11-19",
+          "mirror": "https://fccid.io/JNZMR0077/User-Manual/Users-manual-4292231"
+        },
+        {
+          "id": "4292226",
+          "kind": "Test report",
+          "title": "Test Report (DTS-GFSK)",
+          "available": "2019-05-23",
+          "mirror": "https://fccid.io/JNZMR0077/Test-Report/Test-Report-DTS-GFSK-4292226"
+        },
+        {
+          "id": "4292223",
+          "kind": "ID label",
+          "title": "Label sample and label location",
+          "available": "2019-05-23",
+          "mirror": "https://fccid.io/JNZMR0077/Label/Label-sample-and-label-location-4292223"
+        }
+      ],
+      "name": "Logitech wireless mouse (M-R0077)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZMR0073",
+      "maker": "Logitech Far East Ltd",
+      "date": "2017-10-13",
+      "deviceClass": "2.4GHz Cordless Mouse",
+      "index": "https://fccid.io/JNZMR0073",
+      "exhibits": [
+        {
+          "id": "3604071",
+          "kind": "Internal photos",
+          "title": "Internal Photos.pdf",
+          "available": "2018-03-15",
+          "mirror": "https://fccid.io/JNZMR0073/Internal-Photos/Internal-Photos-pdf-3604071"
+        },
+        {
+          "id": "3604069",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2018-03-15",
+          "mirror": "https://fccid.io/JNZMR0073/External-Photos/External-Photos-pdf-3604069"
+        },
+        {
+          "id": "3604078",
+          "kind": "User manual",
+          "title": "Users Manual (Statement).pdf",
+          "available": "2018-03-15",
+          "mirror": "https://fccid.io/JNZMR0073/User-Manual/Users-Manual-Statement-pdf-3604078"
+        },
+        {
+          "id": "3604074",
+          "kind": "Test report",
+          "title": "Test Report (DTS).pdf",
+          "available": "2017-10-13",
+          "mirror": "https://fccid.io/JNZMR0073/Test-Report/Test-Report-DTS-pdf-3604074"
+        },
+        {
+          "id": "3604070",
+          "kind": "ID label",
+          "title": "Label Sample & Label Location.pdf",
+          "available": "2017-10-13",
+          "mirror": "https://fccid.io/JNZMR0073/Label/Label-Sample-Label-Location-pdf-3604070"
+        }
+      ],
+      "name": "Logitech wireless mouse (M-R0073)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZMR0067",
+      "maker": "Logitech Far East Ltd",
+      "date": "2023-12-17",
+      "deviceClass": "Cordless Mouse",
+      "index": "https://fccid.io/JNZMR0067",
+      "exhibits": [
+        {
+          "id": "6991642",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2023-12-17",
+          "mirror": "https://fccid.io/JNZMR0067/Internal-Photos/Internal-Photos-6991642"
+        },
+        {
+          "id": "6991641",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2023-12-17",
+          "mirror": "https://fccid.io/JNZMR0067/External-Photos/External-Photos-6991641"
+        },
+        {
+          "id": "3260047",
+          "kind": "User manual",
+          "title": "User Manual (Satement) rev.pdf",
+          "available": "2017-07-14",
+          "mirror": "https://fccid.io/JNZMR0067/User-Manual/User-Manual-Satement-rev-pdf-3260047"
+        },
+        {
+          "id": "6991633",
+          "kind": "Test report",
+          "title": "Antenna Test Report",
+          "available": "2023-12-17",
+          "mirror": "https://fccid.io/JNZMR0067/Test-Report/Antenna-Test-Report-6991633"
+        },
+        {
+          "id": "3260038",
+          "kind": "ID label",
+          "title": "ID Label Sample and Location Information rev.pdf",
+          "available": "2017-01-16",
+          "mirror": "https://fccid.io/JNZMR0067/Label/ID-Label-Sample-and-Location-Information-rev-pdf-3260038"
+        }
+      ],
+      "name": "Logitech wireless mouse (M-R0067)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZMR0052",
+      "maker": "Logitech Far East Ltd",
+      "date": "2014-11-19",
+      "deviceClass": "2.4GHz Cordless Mouse",
+      "index": "https://fccid.io/JNZMR0052",
+      "exhibits": [
+        {
+          "id": "2449318",
+          "kind": "Internal photos",
+          "title": "Internal Photos.pdf",
+          "available": "2015-03-11",
+          "mirror": "https://fccid.io/JNZMR0052/Internal-Photos/Internal-Photos-pdf-2449318"
+        },
+        {
+          "id": "2449316",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2015-03-11",
+          "mirror": "https://fccid.io/JNZMR0052/External-Photos/External-Photos-pdf-2449316"
+        },
+        {
+          "id": "2449324",
+          "kind": "User manual",
+          "title": "User Manual (Statements).pdf",
+          "available": "2015-03-11",
+          "mirror": "https://fccid.io/JNZMR0052/User-Manual/User-Manual-Statements-pdf-2449324"
+        },
+        {
+          "id": "2449321",
+          "kind": "Test report",
+          "title": "Test Report (DXX)_rev.pdf",
+          "available": "2014-11-19",
+          "mirror": "https://fccid.io/JNZMR0052/Test-Report/Test-Report-DXX-rev-pdf-2449321"
+        },
+        {
+          "id": "2449317",
+          "kind": "ID label",
+          "title": "ID Label Location Information.pdf",
+          "available": "2014-11-19",
+          "mirror": "https://fccid.io/JNZMR0052/Label/ID-Label-Location-Information-pdf-2449317"
+        }
+      ],
+      "name": "Logitech wireless mouse (M-R0052)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZYR0073",
+      "maker": "Logitech Far East Ltd",
+      "date": "2019-06-24",
+      "deviceClass": "Wireless Keyboard",
+      "index": "https://fccid.io/JNZYR0073",
+      "exhibits": [
+        {
+          "id": "4329402",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2019-12-21",
+          "mirror": "https://fccid.io/JNZYR0073/Internal-Photos/Internal-photos-4329402"
+        },
+        {
+          "id": "4329401",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2019-12-21",
+          "mirror": "https://fccid.io/JNZYR0073/External-Photos/External-photos-4329401"
+        },
+        {
+          "id": "4329412",
+          "kind": "User manual",
+          "title": "User manual",
+          "available": "2019-12-21",
+          "mirror": "https://fccid.io/JNZYR0073/User-Manual/User-manual-4329412"
+        },
+        {
+          "id": "4329406",
+          "kind": "Test report",
+          "title": "Test Report (BT-LE)",
+          "available": "2019-06-24",
+          "mirror": "https://fccid.io/JNZYR0073/Test-Report/Test-Report-BT-LE-4329406"
+        },
+        {
+          "id": "4329403",
+          "kind": "ID label",
+          "title": "Label sample and label location",
+          "available": "2019-06-24",
+          "mirror": "https://fccid.io/JNZYR0073/Label/Label-sample-and-label-location-4329403"
+        }
+      ],
+      "name": "Logitech wireless keyboard (Y-R0073)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZYR0053",
+      "maker": "Logitech Far East Ltd",
+      "date": "2015-02-04",
+      "deviceClass": "2.4GHz Cordless Keyboard",
+      "index": "https://fccid.io/JNZYR0053",
+      "exhibits": [
+        {
+          "id": "2523436",
+          "kind": "Internal photos",
+          "title": "Internal Photos.pdf",
+          "available": "2015-03-31",
+          "mirror": "https://fccid.io/JNZYR0053/Internal-Photos/Internal-Photos-pdf-2523436"
+        },
+        {
+          "id": "2523434",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2015-03-31",
+          "mirror": "https://fccid.io/JNZYR0053/External-Photos/External-Photos-pdf-2523434"
+        },
+        {
+          "id": "2523441",
+          "kind": "User manual",
+          "title": "User Manual (Statements).pdf",
+          "available": "2015-03-31",
+          "mirror": "https://fccid.io/JNZYR0053/User-Manual/User-Manual-Statements-pdf-2523441"
+        },
+        {
+          "id": "2523439",
+          "kind": "Test report",
+          "title": "Test Report rev.pdf",
+          "available": "2015-02-04",
+          "mirror": "https://fccid.io/JNZYR0053/Test-Report/Test-Report-rev-pdf-2523439"
+        },
+        {
+          "id": "2523435",
+          "kind": "ID label",
+          "title": "ID Label Location Information.pdf",
+          "available": "2015-02-04",
+          "mirror": "https://fccid.io/JNZYR0053/Label/ID-Label-Location-Information-pdf-2523435"
+        }
+      ],
+      "name": "Logitech wireless keyboard (Y-R0053)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZCU0007",
+      "maker": "Logitech Far East Ltd",
+      "date": "2010-01-08",
+      "deviceClass": "2.4GHz Transceiver",
+      "index": "https://fccid.io/JNZCU0007",
+      "exhibits": [
+        {
+          "id": "1224883",
+          "kind": "Internal photos",
+          "title": "InttPho_JNZCU0007",
+          "available": "2010-04-01",
+          "mirror": "https://fccid.io/JNZCU0007/Internal-Photos/InttPho-JNZCU0007-1224883"
+        },
+        {
+          "id": "1224880",
+          "kind": "External photos",
+          "title": "ExtPho_JNZCU0007",
+          "available": "2010-04-01",
+          "mirror": "https://fccid.io/JNZCU0007/External-Photos/ExtPho-JNZCU0007-1224880"
+        },
+        {
+          "id": "1224888",
+          "kind": "User manual",
+          "title": "UserMan_JNZCU0007",
+          "available": "2010-04-01",
+          "mirror": "https://fccid.io/JNZCU0007/User-Manual/UserMan-JNZCU0007-1224888"
+        },
+        {
+          "id": "1224886",
+          "kind": "Test report",
+          "title": "TestRpt_JNZCU0007-Revised",
+          "available": "2010-01-08",
+          "mirror": "https://fccid.io/JNZCU0007/Test-Report/TestRpt-JNZCU0007-Revised-1224886"
+        },
+        {
+          "id": "1224881",
+          "kind": "ID label",
+          "title": "LabelLoc_JNZCU0007",
+          "available": "2010-01-08",
+          "mirror": "https://fccid.io/JNZCU0007/Label/LabelLoc-JNZCU0007-1224881"
+        }
+      ],
+      "name": "Logitech USB receiver (C-U0007)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "JNZCU0021",
+      "maker": "Logitech Far East Ltd",
+      "date": "2020-08-12",
+      "deviceClass": "Wireless USB dongle",
+      "index": "https://fccid.io/JNZCU0021",
+      "exhibits": [
+        {
+          "id": "4853848",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2021-02-09",
+          "mirror": "https://fccid.io/JNZCU0021/Internal-Photos/Internal-photos-4853848"
+        },
+        {
+          "id": "4853847",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2021-02-09",
+          "mirror": "https://fccid.io/JNZCU0021/External-Photos/External-photos-4853847"
+        },
+        {
+          "id": "4853857",
+          "kind": "User manual",
+          "title": "Users manual",
+          "available": "2021-02-09",
+          "mirror": "https://fccid.io/JNZCU0021/User-Manual/Users-manual-4853857"
+        },
+        {
+          "id": "4853852",
+          "kind": "Test report",
+          "title": "Test report (DTS-BT LE)",
+          "available": "2020-08-12",
+          "mirror": "https://fccid.io/JNZCU0021/Test-Report/Test-report-DTS-BT-LE-4853852"
+        },
+        {
+          "id": "4853849",
+          "kind": "ID label",
+          "title": "Label sample and label location",
+          "available": "2020-08-12",
+          "mirror": "https://fccid.io/JNZCU0021/Label/Label-sample-and-label-location-4853849"
+        }
+      ],
+      "name": "Logitech USB receiver (C-U0021)",
+      "category": "Keyboards, mice and receivers",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2096",
+      "maker": "Apple Inc.",
+      "date": "2020-12-08",
+      "deviceClass": "Headphone",
+      "index": "https://fccid.io/BCG-A2096",
+      "exhibits": [
+        {
+          "id": "5027902",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2021-06-06",
+          "mirror": "https://fccid.io/BCG-A2096/Internal-Photos/Internal-Photographs-5027902"
+        },
+        {
+          "id": "5027900",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2021-06-06",
+          "mirror": "https://fccid.io/BCG-A2096/External-Photos/External-Photographs-5027900"
+        },
+        {
+          "id": "5027914",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2021-06-06",
+          "mirror": "https://fccid.io/BCG-A2096/User-Manual/Users-Manual-5027914"
+        },
+        {
+          "id": "5027892",
+          "kind": "Test report",
+          "title": "Bluetooth LE Test Report",
+          "available": "2020-12-08",
+          "mirror": "https://fccid.io/BCG-A2096/Test-Report/Bluetooth-LE-Test-Report-5027892"
+        },
+        {
+          "id": "5027901",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2020-12-08",
+          "mirror": "https://fccid.io/BCG-A2096/Label/FCC-ID-Label-and-Location-5027901"
+        }
+      ],
+      "name": "Apple AirPods Max (A2096)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2565",
+      "maker": "Apple Inc.",
+      "date": "2021-10-18",
+      "deviceClass": "Bluetooth Earbuds",
+      "index": "https://fccid.io/BCG-A2565",
+      "exhibits": [
+        {
+          "id": "5480072",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2565/Internal-Photos/Internal-Photos-5480072"
+        },
+        {
+          "id": "5480071",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2565/External-Photos/External-Photos-5480071"
+        },
+        {
+          "id": "5480073",
+          "kind": "User manual",
+          "title": "Users Guide",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2565/User-Manual/Users-Guide-5480073"
+        },
+        {
+          "id": "5480893",
+          "kind": "Test report",
+          "title": "13685813-E3V1_FCCIC_BLE_Report",
+          "available": "2021-10-18",
+          "mirror": "https://fccid.io/BCG-A2565/Test-Report/13685813-E3V1-FCCIC-BLE-Report-5480893"
+        },
+        {
+          "id": "5480068",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2021-10-18",
+          "mirror": "https://fccid.io/BCG-A2565/Label/Label-5480068"
+        }
+      ],
+      "name": "Apple AirPods earbud (A2565)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2564",
+      "maker": "Apple Inc.",
+      "date": "2021-10-18",
+      "deviceClass": "Bluetooth Earbuds",
+      "index": "https://fccid.io/BCG-A2564",
+      "exhibits": [
+        {
+          "id": "5480017",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2564/Internal-Photos/Internal-Photos-5480017"
+        },
+        {
+          "id": "5480016",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2564/External-Photos/External-Photos-5480016"
+        },
+        {
+          "id": "5480018",
+          "kind": "User manual",
+          "title": "Users Guide",
+          "available": "2022-04-01",
+          "mirror": "https://fccid.io/BCG-A2564/User-Manual/Users-Guide-5480018"
+        },
+        {
+          "id": "5480891",
+          "kind": "Test report",
+          "title": "13685813-E2V2 FCCIC_BT_Report",
+          "available": "2021-10-18",
+          "mirror": "https://fccid.io/BCG-A2564/Test-Report/13685813-E2V2-FCCIC-BT-Report-5480891"
+        },
+        {
+          "id": "5480013",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2021-10-18",
+          "mirror": "https://fccid.io/BCG-A2564/Label/Label-5480013"
+        }
+      ],
+      "name": "Apple AirPods earbud (A2564)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2698",
+      "maker": "Apple Inc.",
+      "date": "2022-09-07",
+      "deviceClass": "Wireless Earbuds",
+      "index": "https://fccid.io/BCG-A2698",
+      "exhibits": [
+        {
+          "id": "6087914",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2698/Internal-Photos/Internal-Photographs-6087914"
+        },
+        {
+          "id": "6087912",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2698/External-Photos/External-Photographs-6087912"
+        },
+        {
+          "id": "6087943",
+          "kind": "User manual",
+          "title": "User Guide",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2698/User-Manual/User-Guide-6087943"
+        },
+        {
+          "id": "6087938",
+          "kind": "Test report",
+          "title": "Antenna Gain Measurement Procedure",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2698/Test-Report/Antenna-Gain-Measurement-Procedure-6087938"
+        },
+        {
+          "id": "6087913",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2698/Label/FCC-ID-Label-and-Location-6087913"
+        }
+      ],
+      "name": "Apple AirPods Pro earbud (A2698)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2699",
+      "maker": "Apple Inc.",
+      "date": "2022-09-07",
+      "deviceClass": "Wireless Earbuds",
+      "index": "https://fccid.io/BCG-A2699",
+      "exhibits": [
+        {
+          "id": "6088995",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2699/Internal-Photos/Internal-Photographs-6088995"
+        },
+        {
+          "id": "6088993",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2699/External-Photos/External-Photographs-6088993"
+        },
+        {
+          "id": "6089027",
+          "kind": "User manual",
+          "title": "User Guide",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2699/User-Manual/User-Guide-6089027"
+        },
+        {
+          "id": "6089021",
+          "kind": "Test report",
+          "title": "Antenna Gain Measurement Procedure",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2699/Test-Report/Antenna-Gain-Measurement-Procedure-6089021"
+        },
+        {
+          "id": "6088994",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2699/Label/FCC-ID-Label-and-Location-6088994"
+        }
+      ],
+      "name": "Apple AirPods Pro earbud (A2699)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2700",
+      "maker": "Apple Inc.",
+      "date": "2022-09-07",
+      "deviceClass": "Wireless Charging Case",
+      "index": "https://fccid.io/BCG-A2700",
+      "exhibits": [
+        {
+          "id": "6069466",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2700/Internal-Photos/Internal-Photographs-6069466"
+        },
+        {
+          "id": "6069464",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2700/External-Photos/External-Photographs-6069464"
+        },
+        {
+          "id": "6069476",
+          "kind": "User manual",
+          "title": "User Guide",
+          "available": "2023-03-06",
+          "mirror": "https://fccid.io/BCG-A2700/User-Manual/User-Guide-6069476"
+        },
+        {
+          "id": "6069472",
+          "kind": "Test report",
+          "title": "Antenna Gain Measurement Procedure",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2700/Test-Report/Antenna-Gain-Measurement-Procedure-6069472"
+        },
+        {
+          "id": "6069465",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2022-09-07",
+          "mirror": "https://fccid.io/BCG-A2700/Label/FCC-ID-Label-and-Location-6069465"
+        }
+      ],
+      "name": "Apple AirPods Pro charging case (A2700)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1288",
+      "maker": "Apple Inc.",
+      "date": "2008-09-09",
+      "deviceClass": "iTouch music device with 802.11 b/g and Bluetooth",
+      "index": "https://fccid.io/BCGA1288",
+      "exhibits": [
+        {
+          "id": "997381",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2009-03-07",
+          "mirror": "https://fccid.io/BCGA1288/Internal-Photos/Internal-Photos-997381"
+        },
+        {
+          "id": "997377",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2008-09-09",
+          "mirror": "https://fccid.io/BCGA1288/External-Photos/External-Photos-997377"
+        },
+        {
+          "id": "997379",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2008-09-09",
+          "mirror": "https://fccid.io/BCGA1288/User-Manual/Users-Manual-997379"
+        },
+        {
+          "id": "997380",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2008-09-09",
+          "mirror": "https://fccid.io/BCGA1288/Test-Report/Test-Report-997380"
+        },
+        {
+          "id": "997378",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2008-09-09",
+          "mirror": "https://fccid.io/BCGA1288/Label/Label-997378"
+        }
+      ],
+      "name": "Apple iPod touch (A1288)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA1574",
+      "maker": "Apple Inc.",
+      "date": "2015-07-15",
+      "deviceClass": "iPOD TOUCH",
+      "index": "https://fccid.io/BCGA1574",
+      "exhibits": [
+        {
+          "id": "2668665",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2016-01-02",
+          "mirror": "https://fccid.io/BCGA1574/Internal-Photos/Internal-photos-2668665"
+        },
+        {
+          "id": "2668661",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2016-01-02",
+          "mirror": "https://fccid.io/BCGA1574/External-Photos/External-photos-2668661"
+        },
+        {
+          "id": "2668668",
+          "kind": "User manual",
+          "title": "User manual 1 of 5",
+          "available": "2016-01-02",
+          "mirror": "https://fccid.io/BCGA1574/User-Manual/User-manual-1-of-5-2668668"
+        },
+        {
+          "id": "2668477",
+          "kind": "Test report",
+          "title": "BLE test report",
+          "available": "2015-07-15",
+          "mirror": "https://fccid.io/BCGA1574/Test-Report/BLE-test-report-2668477"
+        },
+        {
+          "id": "2668290",
+          "kind": "ID label",
+          "title": "Label format and format",
+          "available": "2015-07-15",
+          "mirror": "https://fccid.io/BCGA1574/Label/Label-format-and-format-2668290"
+        }
+      ],
+      "name": "Apple iPod touch (A1574)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2178",
+      "maker": "Apple Inc.",
+      "date": "2019-05-28",
+      "deviceClass": "iPod Touch",
+      "index": "https://fccid.io/BCG-A2178",
+      "exhibits": [
+        {
+          "id": "4264995",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2019-07-10",
+          "mirror": "https://fccid.io/BCG-A2178/Internal-Photos/Internal-photos-4264995"
+        },
+        {
+          "id": "4264994",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2019-07-10",
+          "mirror": "https://fccid.io/BCG-A2178/External-Photos/External-photos-4264994"
+        },
+        {
+          "id": "4264996",
+          "kind": "User manual",
+          "title": "User manual",
+          "available": "2019-07-10",
+          "mirror": "https://fccid.io/BCG-A2178/User-Manual/User-manual-4264996"
+        },
+        {
+          "id": "4264946",
+          "kind": "Test report",
+          "title": "BLE test report",
+          "available": "2019-05-28",
+          "mirror": "https://fccid.io/BCG-A2178/Test-Report/BLE-test-report-4264946"
+        },
+        {
+          "id": "4264985",
+          "kind": "ID label",
+          "title": "Label format and location",
+          "available": "2019-05-28",
+          "mirror": "https://fccid.io/BCG-A2178/Label/Label-format-and-location-4264985"
+        }
+      ],
+      "name": "Apple iPod touch (A2178)",
+      "category": "Headphones and music",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCG-A2473",
+      "maker": "Apple Inc.",
+      "date": "2021-09-14",
+      "deviceClass": "Apple Watch",
+      "index": "https://fccid.io/BCG-A2473",
+      "exhibits": [
+        {
+          "id": "5402773",
+          "kind": "Internal photos",
+          "title": "Internal Photographs",
+          "available": "2021-10-19",
+          "mirror": "https://fccid.io/BCG-A2473/Internal-Photos/Internal-Photographs-5402773"
+        },
+        {
+          "id": "5402771",
+          "kind": "External photos",
+          "title": "External Photographs",
+          "available": "2021-10-19",
+          "mirror": "https://fccid.io/BCG-A2473/External-Photos/External-Photographs-5402771"
+        },
+        {
+          "id": "5402782",
+          "kind": "User manual",
+          "title": "User Guide",
+          "available": "2021-10-19",
+          "mirror": "https://fccid.io/BCG-A2473/User-Manual/User-Guide-5402782"
+        },
+        {
+          "id": "5402673",
+          "kind": "Test report",
+          "title": "Bluetooth HDR Test Report",
+          "available": "2021-09-14",
+          "mirror": "https://fccid.io/BCG-A2473/Test-Report/Bluetooth-HDR-Test-Report-5402673"
+        },
+        {
+          "id": "5402772",
+          "kind": "ID label",
+          "title": "FCC ID Label and Location",
+          "available": "2021-09-14",
+          "mirror": "https://fccid.io/BCG-A2473/Label/FCC-ID-Label-and-Location-5402772"
+        }
+      ],
+      "name": "Apple Watch (A2473)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "A3LSMR800",
+      "maker": "Samsung Electronics Co Ltd",
+      "date": "2018-07-23",
+      "deviceClass": "DTS b/g/n Wrist device and BT/BLE",
+      "index": "https://fccid.io/A3LSMR800",
+      "exhibits": [
+        {
+          "id": "3935228",
+          "kind": "User manual",
+          "title": "User Manual_20180709_v1 - [A3LSMR800] User Manual_FCC",
+          "available": "2019-01-19",
+          "mirror": "https://fccid.io/A3LSMR800/User-Manual/User-Manual-20180709-v1-A3LSMR800-User-Manual-FCC-3935228"
+        },
+        {
+          "id": "3935230",
+          "kind": "Test report",
+          "title": "Test Report_20180712_v1 - 4788542023-E1V2_FCC&IC Report DTS WLAN__Part1",
+          "available": "2018-07-23",
+          "mirror": "https://fccid.io/A3LSMR800/Test-Report/Test-Report-20180712-v1-4788542023-E1V2-FCC-IC-Report-DTS-WLAN-Part1-3935230"
+        }
+      ],
+      "name": "Samsung Galaxy Watch (SM-R800)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "XRAFB404",
+      "maker": "Fitbit LLC",
+      "date": "2014-10-14",
+      "deviceClass": "Wireless Activity Tracker",
+      "index": "https://fccid.io/XRAFB404",
+      "exhibits": [
+        {
+          "id": "2412228",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2014-11-13",
+          "mirror": "https://fccid.io/XRAFB404/Internal-Photos/Internal-Photos-2412228"
+        },
+        {
+          "id": "2412226",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2014-11-13",
+          "mirror": "https://fccid.io/XRAFB404/External-Photos/External-Photos-2412226"
+        },
+        {
+          "id": "2412235",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2014-11-13",
+          "mirror": "https://fccid.io/XRAFB404/User-Manual/User-Manual-2412235"
+        },
+        {
+          "id": "2417715",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2014-10-14",
+          "mirror": "https://fccid.io/XRAFB404/Test-Report/Test-Report-2417715"
+        },
+        {
+          "id": "2418133",
+          "kind": "ID label",
+          "title": "Label and Label Location",
+          "available": "2014-10-14",
+          "mirror": "https://fccid.io/XRAFB404/Label/Label-and-Label-Location-2418133"
+        }
+      ],
+      "name": "Fitbit Charge (FB404)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "XRAFB507",
+      "maker": "Fitbit LLC",
+      "date": "2019-08-22",
+      "deviceClass": "Smartwatch",
+      "index": "https://fccid.io/XRAFB507",
+      "exhibits": [
+        {
+          "id": "4406003",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2020-02-18",
+          "mirror": "https://fccid.io/XRAFB507/Internal-Photos/Internal-Photos-4406003"
+        },
+        {
+          "id": "4406001",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2020-02-18",
+          "mirror": "https://fccid.io/XRAFB507/External-Photos/External-Photos-4406001"
+        },
+        {
+          "id": "4406002",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2020-02-18",
+          "mirror": "https://fccid.io/XRAFB507/User-Manual/User-Manual-4406002"
+        },
+        {
+          "id": "4406007",
+          "kind": "Test report",
+          "title": "BLE Report",
+          "available": "2019-08-22",
+          "mirror": "https://fccid.io/XRAFB507/Test-Report/BLE-Report-4406007"
+        },
+        {
+          "id": "4406004",
+          "kind": "ID label",
+          "title": "E-Label Instructions",
+          "available": "2019-08-22",
+          "mirror": "https://fccid.io/XRAFB507/Label/E-Label-Instructions-4406004"
+        }
+      ],
+      "name": "Fitbit Versa 2 (FB507)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "XRAFB511",
+      "maker": "Fitbit LLC",
+      "date": "2020-08-25",
+      "deviceClass": "Smartwatch",
+      "index": "https://fccid.io/XRAFB511",
+      "exhibits": [
+        {
+          "id": "4871075",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-02-21",
+          "mirror": "https://fccid.io/XRAFB511/Internal-Photos/Internal-Photos-4871075"
+        },
+        {
+          "id": "4871074",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2021-02-21",
+          "mirror": "https://fccid.io/XRAFB511/External-Photos/External-Photos-4871074"
+        },
+        {
+          "id": "4871079",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2021-02-21",
+          "mirror": "https://fccid.io/XRAFB511/User-Manual/User-Manual-4871079"
+        },
+        {
+          "id": "4871054",
+          "kind": "Test report",
+          "title": "TestRpt",
+          "available": "2020-08-25",
+          "mirror": "https://fccid.io/XRAFB511/Test-Report/TestRpt-4871054"
+        },
+        {
+          "id": "4871049",
+          "kind": "ID label",
+          "title": "E-Label Package",
+          "available": "2020-08-25",
+          "mirror": "https://fccid.io/XRAFB511/Label/E-Label-Package-4871049"
+        }
+      ],
+      "name": "Fitbit Versa 3 (FB511)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "XRAFB412",
+      "maker": "Fitbit LLC",
+      "date": "2018-12-20",
+      "deviceClass": "Wireless Activity Tracker",
+      "index": "https://fccid.io/XRAFB412",
+      "exhibits": [
+        {
+          "id": "4111653",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2019-06-18",
+          "mirror": "https://fccid.io/XRAFB412/Internal-Photos/Internal-Photos-4111653"
+        },
+        {
+          "id": "4111649",
+          "kind": "External photos",
+          "title": "External Photos FB412",
+          "available": "2019-06-18",
+          "mirror": "https://fccid.io/XRAFB412/External-Photos/External-Photos-FB412-4111649"
+        },
+        {
+          "id": "4111648",
+          "kind": "User manual",
+          "title": "Centauri User Manual 72718",
+          "available": "2019-06-18",
+          "mirror": "https://fccid.io/XRAFB412/User-Manual/Centauri-User-Manual-72718-4111648"
+        },
+        {
+          "id": "4111654",
+          "kind": "Test report",
+          "title": "FC892505_R02_Part15B_Fitbit_FB412_Report",
+          "available": "2018-12-20",
+          "mirror": "https://fccid.io/XRAFB412/Test-Report/FC892505-R02-Part15B-Fitbit-FB412-Report-4111654"
+        },
+        {
+          "id": "4111642",
+          "kind": "ID label",
+          "title": "E-Label Instructions_FB412",
+          "available": "2018-12-20",
+          "mirror": "https://fccid.io/XRAFB412/Label/E-Label-Instructions-FB412-4111642"
+        }
+      ],
+      "name": "Fitbit Inspire (FB412)",
+      "category": "Finders and wearables",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA2159",
+      "maker": "Apple Inc.",
+      "date": "2019-07-09",
+      "deviceClass": "Laptop computer",
+      "index": "https://fccid.io/BCGA2159",
+      "exhibits": [
+        {
+          "id": "4341569",
+          "kind": "Internal photos",
+          "title": "Internal photos 1",
+          "available": "2019-07-11",
+          "mirror": "https://fccid.io/BCGA2159/Internal-Photos/Internal-photos-1-4341569"
+        },
+        {
+          "id": "4341343",
+          "kind": "External photos",
+          "title": "External Photos1",
+          "available": "2019-07-11",
+          "mirror": "https://fccid.io/BCGA2159/External-Photos/External-Photos1-4341343"
+        },
+        {
+          "id": "4341601",
+          "kind": "User manual",
+          "title": "Info guide",
+          "available": "2019-07-11",
+          "mirror": "https://fccid.io/BCGA2159/User-Manual/Info-guide-4341601"
+        },
+        {
+          "id": "4341610",
+          "kind": "Test report",
+          "title": "Report1",
+          "available": "2019-07-09",
+          "mirror": "https://fccid.io/BCGA2159/Test-Report/Report1-4341610"
+        },
+        {
+          "id": "4341606",
+          "kind": "ID label",
+          "title": "Label and location",
+          "available": "2019-07-09",
+          "mirror": "https://fccid.io/BCGA2159/Label/Label-and-location-4341606"
+        }
+      ],
+      "name": "Apple MacBook Pro (A2159)",
+      "category": "Computers and tablets",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA2337",
+      "maker": "Apple Inc.",
+      "date": "2020-11-10",
+      "deviceClass": "Laptop Computer",
+      "index": "https://fccid.io/BCGA2337",
+      "exhibits": [
+        {
+          "id": "4983156",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2021-05-04",
+          "mirror": "https://fccid.io/BCGA2337/Internal-Photos/Internal-Photos-4983156"
+        },
+        {
+          "id": "4983179",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2021-05-04",
+          "mirror": "https://fccid.io/BCGA2337/External-Photos/External-photos-4983179"
+        },
+        {
+          "id": "4983181",
+          "kind": "User manual",
+          "title": "Essential guide",
+          "available": "2021-05-04",
+          "mirror": "https://fccid.io/BCGA2337/User-Manual/Essential-guide-4983181"
+        },
+        {
+          "id": "4983485",
+          "kind": "Test report",
+          "title": "15B report",
+          "available": "2020-11-10",
+          "mirror": "https://fccid.io/BCGA2337/Test-Report/15B-report-4983485"
+        },
+        {
+          "id": "4983484",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2020-11-10",
+          "mirror": "https://fccid.io/BCGA2337/Label/Label-4983484"
+        }
+      ],
+      "name": "Apple MacBook Air (A2337)",
+      "category": "Computers and tablets",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA2338",
+      "maker": "Apple Inc.",
+      "date": "2020-11-10",
+      "deviceClass": "Laptop computer",
+      "index": "https://fccid.io/BCGA2338",
+      "exhibits": [
+        {
+          "id": "4979514",
+          "kind": "Internal photos",
+          "title": "Internal photos",
+          "available": "2021-05-02",
+          "mirror": "https://fccid.io/BCGA2338/Internal-Photos/Internal-photos-4979514"
+        },
+        {
+          "id": "4979510",
+          "kind": "External photos",
+          "title": "External photos",
+          "available": "2021-05-02",
+          "mirror": "https://fccid.io/BCGA2338/External-Photos/External-photos-4979510"
+        },
+        {
+          "id": "4979513",
+          "kind": "User manual",
+          "title": "Essential guide",
+          "available": "2021-05-02",
+          "mirror": "https://fccid.io/BCGA2338/User-Manual/Essential-guide-4979513"
+        },
+        {
+          "id": "4981451",
+          "kind": "Test report",
+          "title": "AC line report",
+          "available": "2020-11-10",
+          "mirror": "https://fccid.io/BCGA2338/Test-Report/AC-line-report-4981451"
+        },
+        {
+          "id": "4981449",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2020-11-10",
+          "mirror": "https://fccid.io/BCGA2338/Label/Label-4981449"
+        }
+      ],
+      "name": "Apple MacBook Pro (A2338)",
+      "category": "Computers and tablets",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "BCGA2435",
+      "maker": "Apple Inc.",
+      "date": "2023-06-12",
+      "deviceClass": "Apple iPad",
+      "index": "https://fccid.io/BCGA2435",
+      "exhibits": [
+        {
+          "id": "6478326",
+          "kind": "Internal photos",
+          "title": "Internal Photographs 1",
+          "available": "2023-11-06",
+          "mirror": "https://fccid.io/BCGA2435/Internal-Photos/Internal-Photographs-1-6478326"
+        },
+        {
+          "id": "6478323",
+          "kind": "External photos",
+          "title": "External Photographs 1",
+          "available": "2023-11-06",
+          "mirror": "https://fccid.io/BCGA2435/External-Photos/External-Photographs-1-6478323"
+        },
+        {
+          "id": "6478352",
+          "kind": "User manual",
+          "title": "User Guide 1",
+          "available": "2023-11-06",
+          "mirror": "https://fccid.io/BCGA2435/User-Manual/User-Guide-1-6478352"
+        },
+        {
+          "id": "6589055",
+          "kind": "Test report",
+          "title": "Part 96 Test Report",
+          "available": "2023-06-12",
+          "mirror": "https://fccid.io/BCGA2435/Test-Report/Part-96-Test-Report-6589055"
+        },
+        {
+          "id": "6478325",
+          "kind": "ID label",
+          "title": "FCC E-Label Info",
+          "available": "2023-05-10",
+          "mirror": "https://fccid.io/BCGA2435/Label/FCC-E-Label-Info-6478325"
+        }
+      ],
+      "name": "Apple iPad (A2435)",
+      "category": "Computers and tablets",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "NOIKBN289",
+      "maker": "Netronix Inc",
+      "date": "2010-10-20",
+      "deviceClass": "Kobo E-reader",
+      "index": "https://fccid.io/NOIKBN289",
+      "exhibits": [
+        {
+          "id": "1363420",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2010-12-01",
+          "mirror": "https://fccid.io/NOIKBN289/Internal-Photos/Internal-Photos-1363420"
+        },
+        {
+          "id": "1363417",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2010-12-01",
+          "mirror": "https://fccid.io/NOIKBN289/External-Photos/External-Photos-1363417"
+        },
+        {
+          "id": "1363427",
+          "kind": "User manual",
+          "title": "User Manual Part 1",
+          "available": "2010-12-01",
+          "mirror": "https://fccid.io/NOIKBN289/User-Manual/User-Manual-Part-1-1363427"
+        },
+        {
+          "id": "1363423",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2010-10-20",
+          "mirror": "https://fccid.io/NOIKBN289/Test-Report/Test-Report-1363423"
+        },
+        {
+          "id": "1363418",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2010-10-20",
+          "mirror": "https://fccid.io/NOIKBN289/Label/Label-1363418"
+        }
+      ],
+      "name": "Kobo e-reader (N289)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN647",
+      "maker": "Netronix Inc",
+      "date": "2010-09-10",
+      "deviceClass": "Kobo E-reader",
+      "index": "https://fccid.io/NOIKBN647",
+      "exhibits": [
+        {
+          "id": "1340785",
+          "kind": "Internal photos",
+          "title": "int photo",
+          "available": "2011-01-31",
+          "mirror": "https://fccid.io/NOIKBN647/Internal-Photos/int-photo-1340785"
+        },
+        {
+          "id": "1340784",
+          "kind": "External photos",
+          "title": "ext photo",
+          "available": "2011-01-31",
+          "mirror": "https://fccid.io/NOIKBN647/External-Photos/ext-photo-1340784"
+        },
+        {
+          "id": "1340798",
+          "kind": "User manual",
+          "title": "Manual part 1",
+          "available": "2011-01-31",
+          "mirror": "https://fccid.io/NOIKBN647/User-Manual/Manual-part-1-1340798"
+        },
+        {
+          "id": "1340999",
+          "kind": "Test report",
+          "title": "DoC-proof 15B report",
+          "available": "2010-09-10",
+          "mirror": "https://fccid.io/NOIKBN647/Test-Report/DoC-proof-15B-report-1340999"
+        },
+        {
+          "id": "1340791",
+          "kind": "ID label",
+          "title": "label loc",
+          "available": "2010-09-10",
+          "mirror": "https://fccid.io/NOIKBN647/Label/label-loc-1340791"
+        }
+      ],
+      "name": "Kobo e-reader (N647)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN613",
+      "maker": "Netronix Inc",
+      "date": "2012-09-14",
+      "deviceClass": "6\"EBOOK READER DEVICE",
+      "index": "https://fccid.io/NOIKBN613",
+      "exhibits": [
+        {
+          "id": "1792295",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2012-10-31",
+          "mirror": "https://fccid.io/NOIKBN613/Internal-Photos/Internal-Photos-1792295"
+        },
+        {
+          "id": "1792292",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2012-10-31",
+          "mirror": "https://fccid.io/NOIKBN613/External-Photos/External-Photos-1792292"
+        },
+        {
+          "id": "1792302",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2012-10-31",
+          "mirror": "https://fccid.io/NOIKBN613/User-Manual/User-Manual-1792302"
+        },
+        {
+          "id": "1792299",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2012-09-14",
+          "mirror": "https://fccid.io/NOIKBN613/Test-Report/Test-Report-1792299"
+        },
+        {
+          "id": "1792293",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2012-09-14",
+          "mirror": "https://fccid.io/NOIKBN613/Label/Label-1792293"
+        }
+      ],
+      "name": "Kobo Glo (N613)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN514",
+      "maker": "Netronix Inc",
+      "date": "2013-07-19",
+      "deviceClass": "6 Inch EBOOK READER",
+      "index": "https://fccid.io/NOIKBN514",
+      "exhibits": [
+        {
+          "id": "2020874",
+          "kind": "Internal photos",
+          "title": "Internal Photos.pdf",
+          "available": "2013-08-30",
+          "mirror": "https://fccid.io/NOIKBN514/Internal-Photos/Internal-Photos-pdf-2020874"
+        },
+        {
+          "id": "2020872",
+          "kind": "External photos",
+          "title": "External Photos.pdf",
+          "available": "2013-08-30",
+          "mirror": "https://fccid.io/NOIKBN514/External-Photos/External-Photos-pdf-2020872"
+        },
+        {
+          "id": "2020881",
+          "kind": "User manual",
+          "title": "User Manual.pdf",
+          "available": "2013-08-30",
+          "mirror": "https://fccid.io/NOIKBN514/User-Manual/User-Manual-pdf-2020881"
+        },
+        {
+          "id": "2020878",
+          "kind": "Test report",
+          "title": "Test Report.pdf",
+          "available": "2013-07-19",
+          "mirror": "https://fccid.io/NOIKBN514/Test-Report/Test-Report-pdf-2020878"
+        },
+        {
+          "id": "2024978",
+          "kind": "ID label",
+          "title": "Label and Location rev 2",
+          "available": "2013-07-19",
+          "mirror": "https://fccid.io/NOIKBN514/Label/Label-and-Location-rev-2-2024978"
+        }
+      ],
+      "name": "Kobo Aura (N514)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN367",
+      "maker": "Netronix Inc",
+      "date": "2024-02-26",
+      "deviceClass": "Electronic Display Device",
+      "index": "https://fccid.io/NOIKBN367",
+      "exhibits": [
+        {
+          "id": "7136146",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2024-08-24",
+          "mirror": "https://fccid.io/NOIKBN367/Internal-Photos/Internal-Photos-7136146"
+        },
+        {
+          "id": "7136145",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2024-08-24",
+          "mirror": "https://fccid.io/NOIKBN367/External-Photos/External-Photos-7136145"
+        },
+        {
+          "id": "7136148",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2024-08-24",
+          "mirror": "https://fccid.io/NOIKBN367/User-Manual/User-Manual-7136148"
+        },
+        {
+          "id": "7136144",
+          "kind": "Test report",
+          "title": "Antenna Datasheet",
+          "available": "2024-02-26",
+          "mirror": "https://fccid.io/NOIKBN367/Test-Report/Antenna-Datasheet-7136144"
+        },
+        {
+          "id": "7136142",
+          "kind": "ID label",
+          "title": "Label & Location",
+          "available": "2024-02-26",
+          "mirror": "https://fccid.io/NOIKBN367/Label/Label-Location-7136142"
+        }
+      ],
+      "name": "Kobo Clara Colour (N367)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN428",
+      "maker": "Netronix Inc",
+      "date": "2023-10-18",
+      "deviceClass": "Electronic Display Device",
+      "index": "https://fccid.io/NOIKBN428",
+      "exhibits": [
+        {
+          "id": "6861626",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2024-04-15",
+          "mirror": "https://fccid.io/NOIKBN428/Internal-Photos/Internal-Photos-6861626"
+        },
+        {
+          "id": "6861624",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2024-04-15",
+          "mirror": "https://fccid.io/NOIKBN428/External-Photos/External-Photos-6861624"
+        },
+        {
+          "id": "6861552",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2024-04-15",
+          "mirror": "https://fccid.io/NOIKBN428/User-Manual/User-Manual-6861552"
+        },
+        {
+          "id": "6861643",
+          "kind": "Test report",
+          "title": "Antenna Datasheet rev",
+          "available": "2023-10-18",
+          "mirror": "https://fccid.io/NOIKBN428/Test-Report/Antenna-Datasheet-rev-6861643"
+        },
+        {
+          "id": "6861625",
+          "kind": "ID label",
+          "title": "e-Label Sample",
+          "available": "2023-10-18",
+          "mirror": "https://fccid.io/NOIKBN428/Label/e-Label-Sample-6861625"
+        }
+      ],
+      "name": "Kobo Libra Colour (N428)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN365",
+      "maker": "Netronix Inc",
+      "date": "2023-12-24",
+      "deviceClass": "Electronic Display Device",
+      "index": "https://fccid.io/NOIKBN365",
+      "exhibits": [
+        {
+          "id": "7007385",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2024-06-22",
+          "mirror": "https://fccid.io/NOIKBN365/Internal-Photos/Internal-Photos-7007385"
+        },
+        {
+          "id": "7007425",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2024-06-22",
+          "mirror": "https://fccid.io/NOIKBN365/User-Manual/Users-Manual-7007425"
+        },
+        {
+          "id": "7007440",
+          "kind": "Test report",
+          "title": "Antenna Datasheet",
+          "available": "2023-12-24",
+          "mirror": "https://fccid.io/NOIKBN365/Test-Report/Antenna-Datasheet-7007440"
+        }
+      ],
+      "name": "Kobo Clara BW (N365)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "NOIKBN418",
+      "maker": "Netronix Inc",
+      "date": "2021-10-12",
+      "deviceClass": "Electronic Display Device",
+      "index": "https://fccid.io/NOIKBN418",
+      "exhibits": [
+        {
+          "id": "5481752",
+          "kind": "Internal photos",
+          "title": "Internal Photo",
+          "available": "2022-04-11",
+          "mirror": "https://fccid.io/NOIKBN418/Internal-Photos/Internal-Photo-5481752"
+        },
+        {
+          "id": "5481158",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2022-04-11",
+          "mirror": "https://fccid.io/NOIKBN418/External-Photos/External-Photos-5481158"
+        },
+        {
+          "id": "5481755",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2022-04-11",
+          "mirror": "https://fccid.io/NOIKBN418/User-Manual/Users-Manual-5481755"
+        },
+        {
+          "id": "5481140",
+          "kind": "Test report",
+          "title": "RF report",
+          "available": "2021-10-12",
+          "mirror": "https://fccid.io/NOIKBN418/Test-Report/RF-report-5481140"
+        },
+        {
+          "id": "5481164",
+          "kind": "ID label",
+          "title": "Label Sample & Label Location",
+          "available": "2021-10-12",
+          "mirror": "https://fccid.io/NOIKBN418/Label/Label-Sample-Label-Location-5481164"
+        }
+      ],
+      "name": "Kobo Libra 2 (N418)",
+      "category": "E-readers",
+      "reviewed": "2026-12-04",
+      "modelGuide": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models"
+    },
+    {
+      "id": "WR9116151212151",
+      "maker": "ecobee Incorporated",
+      "date": "2017-03-31",
+      "deviceClass": "Smart Thermostat",
+      "index": "https://fccid.io/WR9116151212151",
+      "exhibits": [
+        {
+          "id": "3341405",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2017-09-27",
+          "mirror": "https://fccid.io/WR9116151212151/Internal-Photos/Internal-Photos-3341405"
+        },
+        {
+          "id": "3341398",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2017-09-27",
+          "mirror": "https://fccid.io/WR9116151212151/External-Photos/External-Photos-3341398"
+        },
+        {
+          "id": "3341404",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2017-09-27",
+          "mirror": "https://fccid.io/WR9116151212151/User-Manual/User-Manual-3341404"
+        },
+        {
+          "id": "3341401",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2017-03-31",
+          "mirror": "https://fccid.io/WR9116151212151/Test-Report/Test-Report-3341401"
+        },
+        {
+          "id": "3344141",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2017-03-31",
+          "mirror": "https://fccid.io/WR9116151212151/Label/Label-3344141"
+        }
+      ],
+      "name": "ecobee smart thermostat (2017 filing)",
+      "category": "Smart home",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "WR91881541520",
+      "maker": "ecobee Incorporated",
+      "date": "2022-04-04",
+      "deviceClass": "Provide room temperature and occupancy sensing to Ecobee smart thermostat",
+      "index": "https://fccid.io/WR91881541520",
+      "exhibits": [
+        {
+          "id": "5797502",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2022-04-04",
+          "mirror": "https://fccid.io/WR91881541520/Internal-Photos/Internal-Photos-5797502"
+        },
+        {
+          "id": "5797499",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2022-04-04",
+          "mirror": "https://fccid.io/WR91881541520/External-Photos/External-Photos-5797499"
+        },
+        {
+          "id": "5797505",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2022-04-04",
+          "mirror": "https://fccid.io/WR91881541520/User-Manual/User-Manual-5797505"
+        },
+        {
+          "id": "5797506",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2022-04-04",
+          "mirror": "https://fccid.io/WR91881541520/Test-Report/Test-Report-5797506"
+        },
+        {
+          "id": "5797503",
+          "kind": "ID label",
+          "title": "Label",
+          "available": "2022-04-04",
+          "mirror": "https://fccid.io/WR91881541520/Label/Label-5797503"
+        }
+      ],
+      "name": "ecobee room sensor",
+      "category": "Smart home",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "WR92221123114",
+      "maker": "ecobee Incorporated",
+      "date": "2019-06-10",
+      "deviceClass": "thermostat",
+      "index": "https://fccid.io/WR92221123114",
+      "exhibits": [
+        {
+          "id": "4310334",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2019-06-19",
+          "mirror": "https://fccid.io/WR92221123114/Internal-Photos/Internal-Photos-4310334"
+        },
+        {
+          "id": "4253044",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2019-06-04",
+          "mirror": "https://fccid.io/WR92221123114/External-Photos/External-Photos-4253044"
+        },
+        {
+          "id": "4253047",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2019-06-04",
+          "mirror": "https://fccid.io/WR92221123114/User-Manual/User-Manual-4253047"
+        },
+        {
+          "id": "4310338",
+          "kind": "Test report",
+          "title": "Test Report JBP",
+          "available": "2019-06-10",
+          "mirror": "https://fccid.io/WR92221123114/Test-Report/Test-Report-JBP-4310338"
+        },
+        {
+          "id": "4253050",
+          "kind": "ID label",
+          "title": "Label Location",
+          "available": "2019-04-26",
+          "mirror": "https://fccid.io/WR92221123114/Label/Label-Location-4253050"
+        }
+      ],
+      "name": "ecobee thermostat (2019 filing)",
+      "category": "Smart home",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "WR9202428847PR",
+      "maker": "ecobee Incorporated",
+      "date": "2025-04-09",
+      "deviceClass": "Smart Thermostat",
+      "index": "https://fccid.io/WR9202428847PR",
+      "exhibits": [
+        {
+          "id": "8184695",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2025-04-09",
+          "mirror": "https://fccid.io/WR9202428847PR/Internal-Photos/Internal-Photos-8184695"
+        },
+        {
+          "id": "7667087",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2025-01-04",
+          "mirror": "https://fccid.io/WR9202428847PR/External-Photos/External-Photos-7667087"
+        },
+        {
+          "id": "7667084",
+          "kind": "User manual",
+          "title": "User Guide Legal Insert",
+          "available": "2025-01-04",
+          "mirror": "https://fccid.io/WR9202428847PR/User-Manual/User-Guide-Legal-Insert-7667084"
+        },
+        {
+          "id": "8184683",
+          "kind": "Test report",
+          "title": "Test Report BLE",
+          "available": "2025-04-09",
+          "mirror": "https://fccid.io/WR9202428847PR/Test-Report/Test-Report-BLE-8184683"
+        },
+        {
+          "id": "7667088",
+          "kind": "ID label",
+          "title": "Label Sample",
+          "available": "2024-10-15",
+          "mirror": "https://fccid.io/WR9202428847PR/Label/Label-Sample-7667088"
+        }
+      ],
+      "name": "ecobee smart thermostat (2025 filing)",
+      "category": "Smart home",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "WR955470766937",
+      "maker": "ecobee Incorporated",
+      "date": "2023-05-31",
+      "deviceClass": "Smart Thermostat",
+      "index": "https://fccid.io/WR955470766937",
+      "exhibits": [
+        {
+          "id": "6564980",
+          "kind": "Internal photos",
+          "title": "Internal Photo",
+          "available": "2023-05-31",
+          "mirror": "https://fccid.io/WR955470766937/Internal-Photos/Internal-Photo-6564980"
+        },
+        {
+          "id": "5860060",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2022-05-27",
+          "mirror": "https://fccid.io/WR955470766937/External-Photos/External-Photos-5860060"
+        },
+        {
+          "id": "5860063",
+          "kind": "User manual",
+          "title": "Manual",
+          "available": "2022-05-27",
+          "mirror": "https://fccid.io/WR955470766937/User-Manual/Manual-5860063"
+        },
+        {
+          "id": "6564990",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2023-05-31",
+          "mirror": "https://fccid.io/WR955470766937/Test-Report/Test-Report-6564990"
+        },
+        {
+          "id": "5860055",
+          "kind": "ID label",
+          "title": "Label Information",
+          "available": "2022-05-06",
+          "mirror": "https://fccid.io/WR955470766937/Label/Label-Information-5860055"
+        }
+      ],
+      "name": "ecobee smart thermostat (2023 filing)",
+      "category": "Smart home",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "IPH-02723",
+      "maker": "Garmin International Inc",
+      "date": "2017-12-19",
+      "deviceClass": "Wireless Backup Camera",
+      "index": "https://fccid.io/IPH-02723",
+      "exhibits": [
+        {
+          "id": "3682153",
+          "kind": "Internal photos",
+          "title": "Internal Photos",
+          "available": "2018-03-28",
+          "mirror": "https://fccid.io/IPH-02723/Internal-Photos/Internal-Photos-3682153"
+        },
+        {
+          "id": "3682149",
+          "kind": "External photos",
+          "title": "External Photos",
+          "available": "2018-03-28",
+          "mirror": "https://fccid.io/IPH-02723/External-Photos/External-Photos-3682149"
+        },
+        {
+          "id": "3682162",
+          "kind": "User manual",
+          "title": "Users Manual",
+          "available": "2018-03-28",
+          "mirror": "https://fccid.io/IPH-02723/User-Manual/Users-Manual-3682162"
+        },
+        {
+          "id": "3682160",
+          "kind": "Test report",
+          "title": "Test Report",
+          "available": "2017-12-19",
+          "mirror": "https://fccid.io/IPH-02723/Test-Report/Test-Report-3682160"
+        },
+        {
+          "id": "3682158",
+          "kind": "ID label",
+          "title": "ID Label/Location Info",
+          "available": "2017-12-19",
+          "mirror": "https://fccid.io/IPH-02723/Label/ID-Label-Location-Info-3682158"
+        }
+      ],
+      "name": "Garmin wireless backup camera (02723)",
+      "category": "Cameras",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "CNFTPSB1",
+      "maker": "GoPro, Inc.",
+      "date": "2026-04-09",
+      "deviceClass": "Camera",
+      "index": "https://fccid.io/CNFTPSB1",
+      "exhibits": [
+        {
+          "id": "9199325",
+          "kind": "Internal photos",
+          "title": "Internal photo",
+          "available": "2026-10-07",
+          "mirror": "https://fccid.io/CNFTPSB1/Internal-Photos/Internal-photo-9199325"
+        },
+        {
+          "id": "9199324",
+          "kind": "External photos",
+          "title": "External photo",
+          "available": "2026-10-07",
+          "mirror": "https://fccid.io/CNFTPSB1/External-Photos/External-photo-9199324"
+        },
+        {
+          "id": "9199461",
+          "kind": "User manual",
+          "title": "User manual-1",
+          "available": "2026-10-07",
+          "mirror": "https://fccid.io/CNFTPSB1/User-Manual/User-manual-1-9199461"
+        },
+        {
+          "id": "9199318",
+          "kind": "Test report",
+          "title": "Antenna test report",
+          "available": "2026-04-09",
+          "mirror": "https://fccid.io/CNFTPSB1/Test-Report/Antenna-test-report-9199318"
+        },
+        {
+          "id": "9199326",
+          "kind": "ID label",
+          "title": "Label & Location",
+          "available": "2026-04-09",
+          "mirror": "https://fccid.io/CNFTPSB1/Label/Label-Location-9199326"
+        }
+      ],
+      "name": "GoPro camera (TPSB1)",
+      "category": "Cameras",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "CNFASST1",
+      "maker": "GoPro, Inc.",
+      "date": "2016-08-06",
+      "deviceClass": "Video Camera",
+      "index": "https://fccid.io/CNFASST1",
+      "exhibits": [
+        {
+          "id": "3090183",
+          "kind": "Internal photos",
+          "title": "Int Photos",
+          "available": "2017-02-02",
+          "mirror": "https://fccid.io/CNFASST1/Internal-Photos/Int-Photos-3090183"
+        },
+        {
+          "id": "3090205",
+          "kind": "External photos",
+          "title": "Ext Photos",
+          "available": "2017-02-02",
+          "mirror": "https://fccid.io/CNFASST1/External-Photos/Ext-Photos-3090205"
+        },
+        {
+          "id": "3090218",
+          "kind": "User manual",
+          "title": "Safety Guide",
+          "available": "2017-02-02",
+          "mirror": "https://fccid.io/CNFASST1/User-Manual/Safety-Guide-3090218"
+        },
+        {
+          "id": "3091720",
+          "kind": "Test report",
+          "title": "DFS Report Rev",
+          "available": "2016-08-06",
+          "mirror": "https://fccid.io/CNFASST1/Test-Report/DFS-Report-Rev-3091720"
+        },
+        {
+          "id": "3090206",
+          "kind": "ID label",
+          "title": "FCC ID Label",
+          "available": "2016-08-06",
+          "mirror": "https://fccid.io/CNFASST1/Label/FCC-ID-Label-3090206"
+        }
+      ],
+      "name": "GoPro video camera (ASST1)",
+      "category": "Cameras",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "CNFHWMR1",
+      "maker": "GoPro, Inc.",
+      "date": "2016-08-19",
+      "deviceClass": "Video Camera",
+      "index": "https://fccid.io/CNFHWMR1",
+      "exhibits": [
+        {
+          "id": "3105691",
+          "kind": "Internal photos",
+          "title": "Int Photos",
+          "available": "2017-02-15",
+          "mirror": "https://fccid.io/CNFHWMR1/Internal-Photos/Int-Photos-3105691"
+        },
+        {
+          "id": "3105699",
+          "kind": "External photos",
+          "title": "Ext Photos",
+          "available": "2017-02-15",
+          "mirror": "https://fccid.io/CNFHWMR1/External-Photos/Ext-Photos-3105699"
+        },
+        {
+          "id": "3105724",
+          "kind": "User manual",
+          "title": "User Manual",
+          "available": "2017-02-15",
+          "mirror": "https://fccid.io/CNFHWMR1/User-Manual/User-Manual-3105724"
+        },
+        {
+          "id": "3105719",
+          "kind": "Test report",
+          "title": "DFS Test Report",
+          "available": "2016-08-19",
+          "mirror": "https://fccid.io/CNFHWMR1/Test-Report/DFS-Test-Report-3105719"
+        },
+        {
+          "id": "3105712",
+          "kind": "ID label",
+          "title": "FCC ID Label",
+          "available": "2016-08-19",
+          "mirror": "https://fccid.io/CNFHWMR1/Label/FCC-ID-Label-3105712"
+        }
+      ],
+      "name": "GoPro video camera (HWMR1)",
+      "category": "Cameras",
+      "reviewed": "2026-12-04"
     }
   ]
 }

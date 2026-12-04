@@ -4,7 +4,7 @@ import json
 import re
 
 
-def add_search_metadata(page, tool, *, category="UtilitiesApplication", datasets=()):
+def add_search_metadata(page, tool, *, category="UtilitiesApplication", datasets=(), page_type=None):
     slug = tool["id"]
     on_coolcode = (slug != "coolcode-tool-template"
                   and tool["source"].rstrip("/") == f"https://github.com/jsdyer/{slug}")
@@ -21,6 +21,10 @@ def add_search_metadata(page, tool, *, category="UtilitiesApplication", datasets
     }
     if canonical:
         app.update({"@id": canonical + "#application", "url": canonical})
+    if page_type:
+        app = {"@type":page_type,"name":tool["title"],"description":tool["description"],"isAccessibleForFree":True}
+        if canonical:
+            app["url"]=canonical
     if datasets:
         app["about"] = [{"@id": dataset["@id"]} for dataset in datasets]
     graph = {"@context": "https://schema.org", "@graph": [app, *datasets]}

@@ -23,22 +23,29 @@ function inspect(device, focus = false) {
   selected = device;
   const detail = id('detail');
   if (!device) {
-    history.replaceState(null, '', location.pathname + location.search);
+
     detail.replaceChildren(make('p', 'No devices match these filters. Try the FCC search for other authorizations.', 'muted'),
       link('https://www.fcc.gov/oet/ea/fccid', 'Official FCC lookup'));
     return;
   }
-  history.replaceState(null, '', '#' + encodeURIComponent(device.id));
+
   detail.replaceChildren(make('p', `FCC ID · ${device.id}`, 'meta'), make('h2', device.name),
-    make('p', `${device.maker} · ${device.category}`, 'meta'), make('p', device.summary));
+    make('p', `${device.maker} · ${device.category}`, 'meta'), make('p', device.summary || 'Match this ID to the label on your device. Accessories and regional models may have separate filings.'));
+  const actions=make('div',undefined,'actions');
+  actions.append(link('./'+device.page,'Permanent filing page'),link('#query','Search again'),link('#discover','More examples'));
+  if(device.alternate)actions.append(link(device.alternate,'More Pi documents on Device.report'));
+  detail.append(actions);
   const pairs = make('dl');
-  for (const [name, value] of [['Equipment description on filing', device.deviceClass], ['Latest date in reviewed index', device.date]]) {
+  for (const [name, value] of [['Equipment description on filing', device.deviceClass], ['Latest application in reviewed index', device.date], ['Index reviewed',device.reviewed]]) {
     if (value) pairs.append(make('dt', name), make('dd', value));
   }
-  detail.append(pairs);
+
   const sources = make('p');
   sources.append(link('https://www.fcc.gov/oet/ea/fccid', 'FCC lookup instructions'), ' · ', link(device.index, 'Full exhibit index (independent)'));
-  detail.append(sources);
+  if(device.modelGuide)sources.append(' · ',link(device.modelGuide,'Check Kobo models'));
+  const peers=devices.filter(d=>d.category===device.category && d!==device)
+    .sort((a,b)=>Number(b.name.split(' ')[0]===device.name.split(' ')[0])-Number(a.name.split(' ')[0]===device.name.split(' ')[0]) || Math.abs(Date.parse(a.date)-Date.parse(device.date))-Math.abs(Date.parse(b.date)-Date.parse(device.date)));
+  detail.append(make('p','Open an exhibit on the independent FCC ID site or request the original from the FCC. If one site is unavailable, try the other.','hint'));
   const chosen = id('type').value;
   const files = device.exhibits.filter(exhibit => !chosen || exhibit.kind === chosen);
   if (!files.length) detail.append(make('p', 'No matching public files in this selection.', 'notice'));
@@ -51,14 +58,25 @@ function inspect(device, focus = false) {
       const title = make('p', exhibit.title);
       const paths = make('p');
       paths.append(make('span', `Exhibit ${exhibit.id}${date} · `, 'meta'),
-        link(exhibit.official, 'FCC original'), ' · ', link(exhibit.mirror, 'Independent reference'));
+        link(exhibit.mirror, 'View on FCC ID'), ' · ', link(exhibit.official, 'FCC original'));
       row.append(title, paths);
       items.append(row);
     }
     section.append(make('h3', kind), items);
     detail.append(section);
   }
-  if (focus) detail.focus();
+  detail.append(make('h3','Check the filing'),pairs,sources);
+  if(peers.length){
+    const related=make('div',undefined,'chips');
+    related.id='similar';
+    related.tabIndex=-1;
+    actions.append(link('#similar','Related devices ↓'));
+    for(const other of peers.slice(0,5)){
+      const a=link('#'+other.id,other.name);a.className='chip';related.append(a);
+    }
+    detail.append(make('h3','Try another device in '+device.category.toLowerCase()),related);
+  }
+  if (focus) reveal(detail);
 }
 
 function render() {
@@ -70,14 +88,20 @@ function render() {
     button.setAttribute('aria-current', String(device === selected));
     button.append(make('span', `${device.id} · ${device.category}`));
     button.addEventListener('click', () => {
-      inspect(device, matchMedia('(max-width: 760px)').matches);
+      history.pushState(null,'','#'+device.id);
+      inspect(device,true);
       for (const item of container.querySelectorAll('button')) item.setAttribute('aria-current', String(item === button));
     });
     const row = make('li');
     row.append(button);
     container.append(row);
   }
-  id('message').textContent = `${results.length} of ${devices.length} curated devices`;
+  const category=id('category').value;
+  id('message').textContent = (category?category+' · ':'')+results.length+' of '+devices.length+' curated devices. Select a model for its exhibits.';
+  if(selected){
+    const jump=link('#detail','Open '+selected.name+' ↓');
+    id('message').append(' ',jump);
+  }
   id('count').textContent = results.length;
   id('export').disabled = !results.length;
 }
@@ -89,13 +113,15 @@ function filter(preferred = selected) {
   const type = id('type').value;
   results = devices.filter(device => (!category || device.category === category)
     && (!type || device.exhibits.some(exhibit => exhibit.kind === type))
-    && (!words.length || words.every(word => device.search.includes(word)) || (collapse(query) && collapse(device.id).includes(collapse(query)))));
+    && (!words.length || words.every(word => device.search.includes(word) || (collapse(word) && device.compact.includes(collapse(word)))) || (collapse(query) && device.compact.includes(collapse(query)))));
   inspect(results.includes(preferred) ? preferred : results[0]);
   render();
 }
 
-for (const field of ['query','category','type']) id(field).addEventListener('input', () => filter());
+const clearHash=()=>history.replaceState(null,'',location.pathname+location.search);
+for (const field of ['query','category','type']) id(field).addEventListener('input', () => {clearHash();filter();});
 id('reset').addEventListener('click', () => {
+  clearHash();
   for (const field of ['query','category','type']) id(field).value = '';
   filter();
   id('query').focus();
@@ -120,19 +146,50 @@ try {
   const source = await response.json();
   devices = source.devices.map(device => ({
     ...device,
-    search: [device.id, device.name, device.category, device.maker, device.summary, device.deviceClass]
-      .join(' ').toLowerCase()
+    search: [device.id, device.name, device.category, device.maker, device.summary, device.deviceClass, ...device.exhibits.flatMap(e=>[e.title,e.kind,e.id])]
+      .join(' ').toLowerCase(),
+    compact:collapse([device.id,device.name,device.maker].join(' '))
   }));
   for (const category of [...new Set(devices.map(device => device.category))].sort()) {
     id('category').append(new Option(category, category));
   }
-  id('source-date').textContent += ` · reviewed ${source.reviewed}`;
   id('controls').disabled = false;
-  const prefilled = devices.find(device => device.id === document.body.dataset.device);
-  if (prefilled && !location.hash) id('query').value = prefilled.id;
-  filter(devices.find(device => location.hash.slice(1).toUpperCase() === device.id)
-    || prefilled
-    || devices.find(device => device.id === '2ABCB-RPI5'));
+  id('surprise').disabled=false;
+  id('surprise').onclick=()=>{
+    const pool=devices.filter(d=>d!==selected);
+    location.hash=pool[Math.floor(Math.random()*pool.length)].id;
+  };
+  window.addEventListener('hashchange',()=>route(false));
+  document.addEventListener('click',event=>{
+    const a=event.target.closest('a[href^="#"]');
+    if(a && a.hash===location.hash && !event.metaKey && !event.ctrlKey && !event.shiftKey)route(false);
+  });
+  route(true);
 } catch {
   id('message').textContent = 'The catalogue could not be loaded. Reload or open the official FCC source below.';
+}
+
+function reveal(node){
+  node.focus({preventScroll:true});
+  node.scrollIntoView({block:'start'});
+}
+function route(initial){
+  let fragment;
+  try{fragment=decodeURIComponent(location.hash.slice(1));}catch{fragment='';}
+  const device=devices.find(d=>collapse(d.id)===collapse(fragment));
+  const category=fragment.startsWith('category=')?fragment.slice(9):'';
+  if(!initial && fragment && !category && !device && document.getElementById(fragment))return;
+  for(const field of ['query','category','type'])id(field).value='';
+  if(category)id('category').value=category;
+  filter(device || (category?null:devices.find(d=>d.id==='2ABCB-RPI5')));
+  const current=id('results').querySelector('[aria-current=true]');
+  if(current)id('results').scrollTop=current.offsetTop-id('results').offsetTop;
+  if(device)reveal(id('detail'));
+  else if(category && id('category').value)reveal(id('message'));
+  else if(fragment && document.getElementById(fragment))reveal(document.getElementById(fragment));
+  else if(fragment){
+    id('query').value=fragment;
+    filter();
+    reveal(id('message'));
+  }
 }

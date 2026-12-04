@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search a curated index of radio device authorizations and public FCC exhibits.">
+  <meta name="description" content="Explore device interiors through public FCC photos, labels, manuals and tests. Browse phones, consoles, routers and e-readers or search by model and FCC ID.">
   <title>FCC ID and Device Filing Lookup · CoolCode</title>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
@@ -13,19 +13,25 @@
   <header><nav><a href="https://coolcode.ca/"><strong>&gt;_</strong> CoolCode.ca</a><a href="https://github.com/jsdyer/gearautopsy">Source ↗</a></nav></header>
   <main>
     <section class="hero" aria-labelledby="title">
-      <p class="tool-name">Gear Autopsy</p><h1 id="title">FCC ID and Device Filing Lookup</h1><!-- case-context --><nav class="task-entries" aria-label="Start here"><a href="#query">Find a device or FCC ID</a><a href="./raspberry-pi-5.html">Raspberry Pi 5 FCC Filing and Board Photos</a><a href="./nintendo-switch.html">Nintendo Switch HAC-001 FCC Filing and Photos</a></nav>
-      <p>Unlock the filing cabinet behind familiar hardware. Search selected FCC IDs and follow the original internal photos, manuals and radio tests.</p>
-      <p class="source" id="source-date">Curated public filing index</p>
+      <p class="tool-name">GEAR AUTOPSY / FCC EQUIPMENT FILINGS</p>
+      <h1 id="title">What’s inside your <span>gear?</span></h1>
+      <p>Open a device to see the photos, labels and manuals submitted for US radio approval. Match the FCC ID to your hardware before following a document.</p>
+      <p class="source" id="source-date"><!-- coverage --></p>
+      <div class="actions"><a href="#query">Search by model or ID ↓</a><a href="./browse.html">Browse every device</a><button id="surprise" disabled>Surprise me</button></div>
+    </section>
+    <section id="discover"><h2>Pick a device</h2><div class="picks"><!-- featured --></div>
+      <h2>Browse by category</h2><div class="chips"><!-- groups --></div>
+      <noscript><p><a href="./browse.html">Open the full directory and source links without JavaScript.</a></p></noscript>
     </section>
     <fieldset class="controls" id="controls" disabled>
-      <label>Search devices<input id="query" type="search" placeholder="Try AirTag, Switch or 2ABCB-RPI5"></label>
+      <p class="hint">Search this selection by product, applicant, FCC ID or exhibit title and number. For other devices, try the <a href="https://www.fcc.gov/oet/ea/fccid">FCC lookup</a>.</p><label>Search devices<input id="query" type="search" placeholder="Try AirTag, Switch or 2ABCB-RPI5"></label>
       <div class="filters">
         <label>Device type<select id="category"><option value="">All categories</option></select></label>
-        <label>Exhibit type<select id="type"><option value="">Any exhibit type</option><option>Internal photos</option><option>External photos</option><option>Test report</option><option>User manual</option></select></label>
+        <label>Exhibit type<select id="type"><option value="">Any exhibit type</option><option>ID label</option><option>Internal photos</option><option>External photos</option><option>Test report</option><option>User manual</option></select></label>
       </div>
-      <div class="actions"><button type="button" id="export" class="primary" disabled>Export linked exhibits</button><button type="button" id="reset">Reset</button></div>
+      <div class="actions"><button type="button" id="export" class="primary" disabled>Export matching exhibits (CSV)</button><button type="button" id="reset">Reset</button></div>
     </fieldset>
-    <p class="message" id="message" aria-live="polite">Loading device files…</p>
+    <p class="message" id="message" tabindex="-1" aria-live="polite">Loading device files…</p>
     <div class="workspace">
       <section class="panel" aria-labelledby="results-label">
         <div class="panel-head"><h2 id="results-label">Devices</h2><span class="meta" id="count"></span></div>
